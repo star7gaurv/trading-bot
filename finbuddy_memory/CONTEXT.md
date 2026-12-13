@@ -1,21 +1,21 @@
 # Cortexa — Master Context
-Last updated: 2026-11-19 05:45 UTC
+Last updated: 2026-12-13 08:30 UTC
 
 ## Current Regime
-Regime: **BEAR** | Confidence: 80.0% | Since: 2026-11-19
+Regime: **CRASH** | Confidence: 95.0% | Since: 2026-12-13
 
 ## Market Sentiment
-Fear & Greed: 10 (Extreme Fear)
-BTC Dominance: 58.1%
-News Sentiment: 93.8% bullish
+Fear & Greed: 7 (Extreme Fear)
+BTC Dominance: 54.55%
+News Sentiment: 94.7% bullish
 
 ## Bot Performance
-Total Trades: 1413 | Win Rate: 44.9% | Total P&L: -3.47%
+Total Trades: 1538 | Win Rate: 45.8% | Total P&L: -3.82%
 
 ## Open Trades (0)
 - No open trades
 ## Risk Flags
-- None
+- CRASH REGIME — NO NEW ENTRIES
 
 ---
 *← [[FINBUDDY_PROJECT_MEMORY]]*

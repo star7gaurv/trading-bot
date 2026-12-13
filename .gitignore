@@ -77,3 +77,6 @@ scripts/platform/.env
 # generated locally pending one-time `sudo install` to /etc/finbuddy/, see
 # scripts/platform/README.md. Never commit key material.
 scripts/platform/.platform_master.key.tmp
+
+# Too large for GitHub (100 MB per-file limit); kept on disk only.
+finbuddy_memory/arbitrage/ledger.jsonl

@@ -1,316 +1,316 @@
 {
-  "generated": "2026-11-16T06:30:03.088824+00:00",
+  "generated": "2026-12-07T06:30:02.366869+00:00",
   "label_period_candles": 6,
   "pairs": {
     "BTC/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0019,
-        "sign_hit": 0.5027
+        "n": 2169,
+        "ic": 0.018,
+        "sign_hit": 0.5048
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0076,
-        "sign_hit": 0.507
+        "ic": 0.0191,
+        "sign_hit": 0.4704
       }
     },
     "SOL/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0108,
-        "sign_hit": 0.5135
+        "n": 2169,
+        "ic": 0.0398,
+        "sign_hit": 0.5187
       },
       "rolling_30d": {
         "n": 710,
-        "ic": -0.0198,
-        "sign_hit": 0.4676
+        "ic": 0.0512,
+        "sign_hit": 0.4831
       }
     },
     "XRP/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.0292,
-        "sign_hit": 0.4877
+        "n": 2169,
+        "ic": -0.0213,
+        "sign_hit": 0.4929
       },
       "rolling_30d": {
         "n": 710,
-        "ic": -0.0781,
-        "sign_hit": 0.4789
+        "ic": -0.0016,
+        "sign_hit": 0.4718
       }
     },
     "DOT/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0793,
-        "sign_hit": 0.4949
+        "n": 2169,
+        "ic": 0.1142,
+        "sign_hit": 0.4952
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.221,
-        "sign_hit": 0.4549
+        "ic": 0.2576,
+        "sign_hit": 0.469
       }
     },
     "ADA/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0484,
-        "sign_hit": 0.5009
+        "n": 2169,
+        "ic": 0.0705,
+        "sign_hit": 0.5048
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1788,
-        "sign_hit": 0.4676
+        "ic": 0.1418,
+        "sign_hit": 0.5014
       }
     },
     "AVAX/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.0038,
-        "sign_hit": 0.5069
+        "n": 2169,
+        "ic": -0.0004,
+        "sign_hit": 0.4956
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0933,
-        "sign_hit": 0.493
+        "ic": 0.1043,
+        "sign_hit": 0.438
       }
     },
     "LINK/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0602,
-        "sign_hit": 0.5045
+        "n": 2169,
+        "ic": 0.0816,
+        "sign_hit": 0.5201
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0035,
-        "sign_hit": 0.4789
+        "ic": 0.0759,
+        "sign_hit": 0.5183
       }
     },
     "NEAR/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0308,
-        "sign_hit": 0.5057
+        "n": 2169,
+        "ic": 0.0252,
+        "sign_hit": 0.509
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1103,
-        "sign_hit": 0.4831
+        "ic": -0.0109,
+        "sign_hit": 0.4873
       }
     },
     "ARB/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.1108,
-        "sign_hit": 0.5327
+        "n": 2169,
+        "ic": 0.0702,
+        "sign_hit": 0.5154
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0968,
-        "sign_hit": 0.531
+        "ic": -0.0042,
+        "sign_hit": 0.4451
       }
     },
     "OP/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.0328,
-        "sign_hit": 0.4835
+        "n": 2169,
+        "ic": -0.0144,
+        "sign_hit": 0.474
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0724,
-        "sign_hit": 0.4535
+        "ic": 0.005,
+        "sign_hit": 0.4197
       }
     },
     "APT/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0366,
-        "sign_hit": 0.4943
+        "n": 2169,
+        "ic": 0.0316,
+        "sign_hit": 0.491
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.2657,
-        "sign_hit": 0.5014
+        "ic": 0.0769,
+        "sign_hit": 0.4761
       }
     },
     "SUI/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.023,
-        "sign_hit": 0.5039
+        "n": 2169,
+        "ic": 0.0289,
+        "sign_hit": 0.4924
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1496,
-        "sign_hit": 0.5423
+        "ic": 0.1583,
+        "sign_hit": 0.4648
       }
     },
     "UNI/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0183,
-        "sign_hit": 0.5333
+        "n": 2169,
+        "ic": 0.0411,
+        "sign_hit": 0.538
       },
       "rolling_30d": {
         "n": 710,
-        "ic": -0.0424,
-        "sign_hit": 0.5211
+        "ic": 0.0419,
+        "sign_hit": 0.5099
       }
     },
     "ENA/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.0118,
-        "sign_hit": 0.5039
+        "n": 2169,
+        "ic": -0.0373,
+        "sign_hit": 0.4882
       },
       "rolling_30d": {
         "n": 710,
-        "ic": -0.0117,
-        "sign_hit": 0.4817
+        "ic": -0.1093,
+        "sign_hit": 0.4169
       }
     },
     "TAO/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0409,
-        "sign_hit": 0.4967
+        "n": 2169,
+        "ic": 0.0734,
+        "sign_hit": 0.4998
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0937,
-        "sign_hit": 0.4775
+        "ic": 0.1493,
+        "sign_hit": 0.493
       }
     },
     "ONDO/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.0062,
-        "sign_hit": 0.4853
+        "n": 2169,
+        "ic": -0.0065,
+        "sign_hit": 0.4809
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0016,
-        "sign_hit": 0.4549
+        "ic": 0.053,
+        "sign_hit": 0.4366
       }
     },
     "POL/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0288,
-        "sign_hit": 0.5093
+        "n": 2169,
+        "ic": 0.005,
+        "sign_hit": 0.4956
       },
       "rolling_30d": {
         "n": 710,
-        "ic": -0.0194,
-        "sign_hit": 0.4859
+        "ic": -0.0108,
+        "sign_hit": 0.4225
       }
     },
     "1000PEPE/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0447,
-        "sign_hit": 0.5279
+        "n": 2169,
+        "ic": 0.008,
+        "sign_hit": 0.5113
       },
       "rolling_30d": {
         "n": 710,
-        "ic": -0.0079,
-        "sign_hit": 0.5155
+        "ic": -0.0299,
+        "sign_hit": 0.4366
       }
     },
     "WIF/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.1234,
-        "sign_hit": 0.5195
+        "n": 2169,
+        "ic": 0.1201,
+        "sign_hit": 0.5196
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1645,
-        "sign_hit": 0.4958
+        "ic": 0.0962,
+        "sign_hit": 0.493
       }
     },
     "RENDER/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0614,
-        "sign_hit": 0.5135
+        "n": 2169,
+        "ic": 0.0314,
+        "sign_hit": 0.491
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1643,
-        "sign_hit": 0.5183
+        "ic": 0.022,
+        "sign_hit": 0.4479
       }
     },
     "LDO/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0238,
-        "sign_hit": 0.4847
+        "n": 2169,
+        "ic": 0.0354,
+        "sign_hit": 0.4924
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1041,
-        "sign_hit": 0.469
+        "ic": 0.1105,
+        "sign_hit": 0.5056
       }
     },
     "ETH/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.0354,
-        "sign_hit": 0.4799
+        "n": 2169,
+        "ic": -0.0021,
+        "sign_hit": 0.4846
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.0413,
-        "sign_hit": 0.4845
+        "ic": 0.1083,
+        "sign_hit": 0.4577
       }
     },
     "LTC/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0298,
-        "sign_hit": 0.4865
+        "n": 2169,
+        "ic": 0.0453,
+        "sign_hit": 0.4998
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1001,
-        "sign_hit": 0.4803
+        "ic": 0.0508,
+        "sign_hit": 0.5
       }
     },
     "FET/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": 0.0035,
-        "sign_hit": 0.4817
+        "n": 2169,
+        "ic": -0.0012,
+        "sign_hit": 0.4813
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1473,
-        "sign_hit": 0.4873
+        "ic": 0.0065,
+        "sign_hit": 0.4732
       }
     },
     "FIL/USDT:USDT": {
       "full": {
-        "n": 1665,
-        "ic": -0.04,
-        "sign_hit": 0.4649
+        "n": 2169,
+        "ic": -0.0076,
+        "sign_hit": 0.4735
       },
       "rolling_30d": {
         "n": 710,
-        "ic": 0.1031,
-        "sign_hit": 0.4254
+        "ic": 0.0696,
+        "sign_hit": 0.4521
       }
     }
   },
   "pooled": {
-    "n": 41625,
-    "ic": 0.0172,
-    "do_predict_rate": 0.626
+    "n": 54225,
+    "ic": 0.0243,
+    "do_predict_rate": 0.685
   },
   "pooled_30d": {
     "n": 17750,
-    "ic": 0.0532,
+    "ic": 0.0454,
     "do_predict_rate": 1.0
   }
 }

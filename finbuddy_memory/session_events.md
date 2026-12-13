@@ -319,3 +319,8 @@ um_threads=2** added to both config.json and 23_regression_15m_di_config.json. 
 - **2026-11-04 12:00 UTC** — Regime changed: NEUTRAL → BEAR
 - **2026-11-05 12:00 UTC** — Regime changed: BEAR → NEUTRAL
 - **2026-11-11 12:00 UTC** — Regime changed: NEUTRAL → BEAR
+- **2026-11-21 12:00 UTC** — Regime changed: BEAR → CRASH
+- **2026-11-23 12:00 UTC** — Regime changed: CRASH → BEAR
+- **2026-11-24 12:00 UTC** — Regime changed: BEAR → CRASH
+- **2026-11-26 12:00 UTC** — Regime changed: CRASH → BEAR
+- **2026-12-04 12:00 UTC** — Regime changed: BEAR → CRASH

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19T05:30:01.882915+00:00",
+  "updated": "2026-12-13T08:30:02.144220+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,229 +9,318 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "SOL/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 4,
-        "wins": 0,
+    "APT/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 5,
         "losses": 4,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -2.8,
-        "avg_profit_pct": -0.932
+        "wr": 0.5556,
+        "pf": 1.667,
+        "profit_usdt": 2.44,
+        "avg_profit_pct": 0.511
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.64,
+        "avg_profit_pct": 1.21
       }
     },
-    "APT/USDT:USDT": {
-      "NEUTRAL": {
+    "XRP/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 2,
+        "losses": 3,
+        "wr": 0.4,
+        "pf": 0.205,
+        "profit_usdt": -1.98,
+        "avg_profit_pct": -0.734
+      }
+    },
+    "POL/USDT:USDT": {
+      "BEAR": {
+        "n": 7,
+        "wins": 5,
+        "losses": 2,
+        "wr": 0.7143,
+        "pf": 2.508,
+        "profit_usdt": 0.89,
+        "avg_profit_pct": 0.234
+      }
+    },
+    "NEAR/USDT:USDT": {
+      "BEAR": {
         "n": 4,
-        "wins": 3,
-        "losses": 1,
-        "wr": 0.75,
-        "pf": 10.786,
-        "profit_usdt": 4.11,
-        "avg_profit_pct": 1.37
+        "wins": 2,
+        "losses": 2,
+        "wr": 0.5,
+        "pf": 0.561,
+        "profit_usdt": -1.75,
+        "avg_profit_pct": -0.86
       },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.18,
+        "avg_profit_pct": 0.34
+      }
+    },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 11,
+        "wins": 6,
+        "losses": 5,
+        "wr": 0.5455,
+        "pf": 1.14,
+        "profit_usdt": 0.62,
+        "avg_profit_pct": 0.113
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 1.68,
+        "avg_profit_pct": 3.14
+      }
+    },
+    "ETH/USDT:USDT": {
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.33,
+        "avg_profit_pct": 0.63
+      },
+      "BEAR": {
+        "n": 2,
+        "wins": 2,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.38,
+        "avg_profit_pct": 0.36
+      }
+    },
+    "AVAX/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 3,
+        "losses": 2,
+        "wr": 0.6,
+        "pf": 0.315,
+        "profit_usdt": -1.22,
+        "avg_profit_pct": -0.454
+      }
+    },
+    "SOL/USDT:USDT": {
+      "BEAR": {
+        "n": 7,
+        "wins": 4,
+        "losses": 3,
+        "wr": 0.5714,
+        "pf": 0.638,
+        "profit_usdt": -0.55,
+        "avg_profit_pct": -0.146
+      }
+    },
+    "ARB/USDT:USDT": {
       "BEAR": {
         "n": 8,
         "wins": 6,
         "losses": 2,
         "wr": 0.75,
-        "pf": 8.375,
-        "profit_usdt": 5.9,
-        "avg_profit_pct": 1.38
-      }
-    },
-    "LTC/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 2,
-        "wins": 1,
+        "pf": 2.789,
+        "profit_usdt": 2.2,
+        "avg_profit_pct": 0.517
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 0,
         "losses": 1,
-        "wr": 0.5,
-        "pf": 0.504,
-        "profit_usdt": -0.59,
-        "avg_profit_pct": -0.39
-      }
-    },
-    "ARB/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 3,
-        "wins": 2,
-        "losses": 1,
-        "wr": 0.6667,
-        "pf": 2.646,
-        "profit_usdt": 1.58,
-        "avg_profit_pct": 0.707
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.45,
+        "avg_profit_pct": -0.86
       }
     },
     "BTC/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.1,
-        "avg_profit_pct": 0.12
-      }
-    },
-    "TAO/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 2,
-        "wins": 1,
-        "losses": 1,
-        "wr": 0.5,
-        "pf": 0.608,
-        "profit_usdt": -0.51,
-        "avg_profit_pct": -0.335
-      }
-    },
-    "SUI/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 1.34,
-        "avg_profit_pct": 1.78
-      }
-    },
-    "DOT/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 1,
-        "wins": 0,
-        "losses": 1,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -1.35,
-        "avg_profit_pct": -1.8
-      }
-    },
-    "NEAR/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.43,
-        "avg_profit_pct": 0.61
-      }
-    },
-    "OP/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.92,
-        "avg_profit_pct": 1.23
-      },
       "BEAR": {
-        "n": 1,
+        "n": 4,
         "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 2.78,
-        "avg_profit_pct": 5.22
-      }
-    },
-    "FET/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 3,
-        "wins": 3,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 5.21,
-        "avg_profit_pct": 2.31
-      }
-    },
-    "FIL/USDT:USDT": {
-      "BEAR": {
-        "n": 1,
-        "wins": 0,
-        "losses": 1,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -1.18,
-        "avg_profit_pct": -2.22
-      },
-      "NEUTRAL": {
-        "n": 2,
-        "wins": 2,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.84,
-        "avg_profit_pct": 0.56
+        "losses": 3,
+        "wr": 0.25,
+        "pf": 1.293,
+        "profit_usdt": 0.12,
+        "avg_profit_pct": 0.05
       }
     },
     "UNI/USDT:USDT": {
-      "NEUTRAL": {
+      "BEAR": {
+        "n": 8,
+        "wins": 5,
+        "losses": 3,
+        "wr": 0.625,
+        "pf": 1.647,
+        "profit_usdt": 1.91,
+        "avg_profit_pct": 0.465
+      }
+    },
+    "LDO/USDT:USDT": {
+      "BEAR": {
+        "n": 3,
+        "wins": 1,
+        "losses": 2,
+        "wr": 0.3333,
+        "pf": 0.22,
+        "profit_usdt": -1.38,
+        "avg_profit_pct": -0.863
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 1.24,
+        "avg_profit_pct": 2.34
+      }
+    },
+    "FET/USDT:USDT": {
+      "BEAR": {
+        "n": 2,
+        "wins": 0,
+        "losses": 2,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -1.44,
+        "avg_profit_pct": -1.345
+      }
+    },
+    "1000PEPE/USDT:USDT": {
+      "BEAR": {
         "n": 3,
         "wins": 2,
         "losses": 1,
         "wr": 0.6667,
-        "pf": 3.938,
-        "profit_usdt": 2.35,
-        "avg_profit_pct": 1.11
+        "pf": 0.298,
+        "profit_usdt": -1.84,
+        "avg_profit_pct": -1.133
       }
     },
-    "1000PEPE/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 1,
-        "wins": 0,
-        "losses": 1,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -1.34,
-        "avg_profit_pct": -1.77
+    "LTC/USDT:USDT": {
+      "BEAR": {
+        "n": 8,
+        "wins": 4,
+        "losses": 4,
+        "wr": 0.5,
+        "pf": 0.94,
+        "profit_usdt": -0.14,
+        "avg_profit_pct": -0.027
       }
     },
     "ADA/USDT:USDT": {
-      "NEUTRAL": {
+      "BEAR": {
+        "n": 2,
+        "wins": 1,
+        "losses": 1,
+        "wr": 0.5,
+        "pf": 6.0,
+        "profit_usdt": 0.1,
+        "avg_profit_pct": 0.095
+      },
+      "CRASH": {
         "n": 1,
         "wins": 1,
         "losses": 0,
         "wr": 1.0,
         "pf": null,
-        "profit_usdt": 0.68,
-        "avg_profit_pct": 0.9
+        "profit_usdt": 1.0,
+        "avg_profit_pct": 1.88
       }
     },
-    "AVAX/USDT:USDT": {
-      "NEUTRAL": {
-        "n": 2,
-        "wins": 1,
-        "losses": 1,
-        "wr": 0.5,
-        "pf": 0.212,
-        "profit_usdt": -0.89,
-        "avg_profit_pct": -0.66
-      }
-    },
-    "XRP/USDT:USDT": {
+    "ENA/USDT:USDT": {
       "BEAR": {
-        "n": 2,
-        "wins": 1,
+        "n": 1,
+        "wins": 0,
         "losses": 1,
-        "wr": 0.5,
-        "pf": 0.414,
-        "profit_usdt": -0.51,
-        "avg_profit_pct": -0.475
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -3.32,
+        "avg_profit_pct": -6.19
       }
     },
-    "POL/USDT:USDT": {
+    "ONDO/USDT:USDT": {
       "BEAR": {
-        "n": 4,
+        "n": 6,
         "wins": 3,
+        "losses": 3,
+        "wr": 0.5,
+        "pf": 1.649,
+        "profit_usdt": 1.35,
+        "avg_profit_pct": 0.432
+      }
+    },
+    "DOT/USDT:USDT": {
+      "BEAR": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 2.04,
+        "avg_profit_pct": 3.88
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 2.79,
+        "avg_profit_pct": 5.26
+      }
+    },
+    "OP/USDT:USDT": {
+      "BEAR": {
+        "n": 1,
+        "wins": 0,
         "losses": 1,
-        "wr": 0.75,
-        "pf": 4.138,
-        "profit_usdt": 0.91,
-        "avg_profit_pct": 0.422
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.82,
+        "avg_profit_pct": -1.55
+      }
+    },
+    "LINK/USDT:USDT": {
+      "BEAR": {
+        "n": 1,
+        "wins": 0,
+        "losses": 1,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.17,
+        "avg_profit_pct": -0.32
+      }
+    },
+    "WIF/USDT:USDT": {
+      "BEAR": {
+        "n": 1,
+        "wins": 0,
+        "losses": 1,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.15,
+        "avg_profit_pct": -0.28
       }
     }
   },

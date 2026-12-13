@@ -49,3 +49,8 @@
 | 2026-11-04 | NEUTRAL → BEAR | Confidence: 80.0% |
 | 2026-11-05 | BEAR → NEUTRAL | Confidence: 70.0% |
 | 2026-11-11 | NEUTRAL → BEAR | Confidence: 80.0% |
+| 2026-11-21 | BEAR → CRASH | Confidence: 95.0% |
+| 2026-11-23 | CRASH → BEAR | Confidence: 80.0% |
+| 2026-11-24 | BEAR → CRASH | Confidence: 95.0% |
+| 2026-11-26 | CRASH → BEAR | Confidence: 80.0% |
+| 2026-12-04 | BEAR → CRASH | Confidence: 95.0% |

@@ -1,15 +1,15 @@
 ---
-regime: BEAR
-confidence: 0.8
-since: 2026-11-19
-updated: 2026-11-19T04:00:02.663312+00:00
+regime: CRASH
+confidence: 0.95
+since: 2026-12-13
+updated: 2026-12-13T08:00:03.641370+00:00
 ---
-# Current Market Regime: BEAR
+# Current Market Regime: CRASH
 
-**Confidence:** 80.0%
-**Active since:** 2026-11-19
-**Previous regime:** BEAR
-**Last updated:** 2026-11-19T04:00:02.663312+00:00
+**Confidence:** 95.0%
+**Active since:** 2026-12-13
+**Previous regime:** CRASH
+**Last updated:** 2026-12-13T08:00:03.641370+00:00
 
 ## Regime Reference
 | Regime | Brain Behavior |

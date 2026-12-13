@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T00:30:02.747012+00:00",
+  "generated_at": "2026-12-13T06:30:02.693815+00:00",
   "findings": {
     "dead_timeframes": [
       "5m",
@@ -159,9 +159,9 @@
     },
     "window_stats": {
       "bear_2025Q1": {
-        "n": 340,
-        "avg_wr": 0.455,
-        "avg_pf": 0.775
+        "n": 341,
+        "avg_wr": 0.454,
+        "avg_pf": 0.774
       },
       "bull_2024Q1": {
         "n": 256,
@@ -174,9 +174,9 @@
         "avg_pf": 0.776
       },
       "bear_2026Q1": {
-        "n": 127,
-        "avg_wr": 0.406,
-        "avg_pf": 0.542
+        "n": 136,
+        "avg_wr": 0.408,
+        "avg_pf": 0.538
       },
       "bull_2025Q4": {
         "n": 69,
@@ -217,10 +217,10 @@
         "avg_trades_day": 7.27
       },
       "1h": {
-        "n": 489,
-        "avg_pf": 0.654,
+        "n": 499,
+        "avg_pf": 0.65,
         "avg_wr": 0.4,
-        "avg_trades_day": 5.28
+        "avg_trades_day": 5.42
       },
       "5m": {
         "n": 18,
@@ -242,7 +242,7 @@
       }
     }
   },
-  "pruned": 2,
+  "pruned": 0,
   "actions": [
     "Queued \u00d71 expansion to untested window recent_90d"
   ],
