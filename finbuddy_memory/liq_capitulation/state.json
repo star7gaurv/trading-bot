@@ -1,27 +1,13 @@
 {
-  "positions": {
-    "DOTUSDT": {
-      "symbol": "DOTUSDT",
-      "side": "long",
-      "entry_price": 0.5457,
-      "notional": 200.0,
-      "entry_liq_z": 2.311,
-      "entry_liq_long_usd": 352797.0,
-      "opened_at": "2026-12-14T18:50:02.643615+00:00",
-      "fees_paid": 0.04,
-      "entry_slippage_cost": 0.04,
-      "execution_model": "book_v1",
-      "entry_fill_ratio": 1.0
-    }
-  },
-  "realized_pnl": 19.04974,
+  "positions": {},
+  "realized_pnl": 12.283698,
   "wins": 43,
-  "losses": 45,
-  "last_update": "2026-12-14T21:50:13.887360+00:00",
+  "losses": 46,
+  "last_update": "2026-12-14T22:50:15.394392+00:00",
   "pending_orders": {},
   "execution": {
     "submitted": 59,
-    "filled": 81,
+    "filled": 82,
     "partial": 0,
     "expired": 18,
     "rejected": 0
