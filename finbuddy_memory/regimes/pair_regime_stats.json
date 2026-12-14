@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:00:01.898835+00:00",
+  "updated": "2026-12-14T08:30:01.386626+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -11,13 +11,13 @@
   "stats": {
     "APT/USDT:USDT": {
       "BEAR": {
-        "n": 6,
-        "wins": 3,
+        "n": 5,
+        "wins": 2,
         "losses": 3,
-        "wr": 0.5,
-        "pf": 1.502,
-        "profit_usdt": 1.56,
-        "avg_profit_pct": 0.492
+        "wr": 0.4,
+        "pf": 1.113,
+        "profit_usdt": 0.35,
+        "avg_profit_pct": 0.136
       },
       "CRASH": {
         "n": 1,
