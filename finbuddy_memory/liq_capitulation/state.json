@@ -3,10 +3,39 @@
   "realized_pnl": 12.283698,
   "wins": 43,
   "losses": 46,
-  "last_update": "2026-12-14T22:50:15.394392+00:00",
-  "pending_orders": {},
+  "last_update": "2026-12-14T23:50:15.493823+00:00",
+  "pending_orders": {
+    "SUIUSDT": {
+      "order_id": "d3fdc8e05c8c467a8728eac1c2070345",
+      "status": "submitted",
+      "side": "buy",
+      "requested_notional": 200.0,
+      "limit_price": 0.5515,
+      "submitted_at": "2026-12-14T23:50:14.153020+00:00",
+      "expires_at": "2026-12-15T01:20:14.153020+00:00",
+      "book_bid": 0.5515,
+      "book_ask": 0.5516,
+      "symbol": "SUIUSDT",
+      "liq_long_z": 2.067,
+      "liq_long_usd": 415439.0
+    },
+    "TAOUSDT": {
+      "order_id": "f9b2a108a9324462939cf9ffa0e47a6e",
+      "status": "submitted",
+      "side": "buy",
+      "requested_notional": 200.0,
+      "limit_price": 144.5,
+      "submitted_at": "2026-12-14T23:50:14.908223+00:00",
+      "expires_at": "2026-12-15T01:20:14.908223+00:00",
+      "book_bid": 144.5,
+      "book_ask": 144.51,
+      "symbol": "TAOUSDT",
+      "liq_long_z": 2.002,
+      "liq_long_usd": 152908.0
+    }
+  },
   "execution": {
-    "submitted": 59,
+    "submitted": 61,
     "filled": 82,
     "partial": 0,
     "expired": 18,
