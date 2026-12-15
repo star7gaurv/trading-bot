@@ -12,8 +12,8 @@
       "er": 0.017,
       "vol_pct": 1.47,
       "deployed_at": "2026-12-05T12:40:04.181252+00:00",
-      "last_price": 2.2705,
-      "last_price_ts": "2026-12-15T04:40:02.794917+00:00",
+      "last_price": 2.3005,
+      "last_price_ts": "2026-12-15T05:40:02.302583+00:00",
       "execution_model": "book_v1",
       "quote_cash": 159.712568388,
       "base_qty": 58.996084635434,
@@ -43,7 +43,7 @@
       },
       "fees_paid": 0.12493392,
       "slippage_cost": 0.07243392,
-      "last_equity": 293.66317855,
+      "last_equity": 295.43306109,
       "closing": false
     },
     "ARB": {
@@ -58,8 +58,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.09729499999999999,
-      "last_price_ts": "2026-12-15T04:40:03.368387+00:00",
+      "last_price": 0.097325,
+      "last_price_ts": "2026-12-15T05:40:02.611735+00:00",
       "execution_model": "book_v1",
       "quote_cash": 59.97,
       "base_qty": 2338.846767459002,
@@ -144,7 +144,7 @@
       },
       "fees_paid": 0.0929874,
       "slippage_cost": 0.0404874,
-      "last_equity": 287.52809624,
+      "last_equity": 287.59826164,
       "closing": false
     },
     "WIF": {
@@ -159,8 +159,8 @@
       "er": 0.009,
       "vol_pct": 1.35,
       "deployed_at": "2026-12-09T02:40:04.483711+00:00",
-      "last_price": 0.10405,
-      "last_price_ts": "2026-12-15T04:40:03.671697+00:00",
+      "last_price": 0.10305,
+      "last_price_ts": "2026-12-15T05:40:02.943397+00:00",
       "execution_model": "book_v1",
       "quote_cash": 62.3525701088,
       "base_qty": 2092.810106682989,
@@ -223,12 +223,12 @@
       },
       "fees_paid": 0.10545801,
       "slippage_cost": 0.05295801,
-      "last_equity": 280.10946171,
+      "last_equity": 278.0166516,
       "closing": false
     }
   },
   "realized_pnl": -285.524406,
-  "last_update": "2026-12-15T04:40:03.687072+00:00",
+  "last_update": "2026-12-15T05:40:02.958633+00:00",
   "execution": {
     "submitted": 539,
     "filled": 387,
