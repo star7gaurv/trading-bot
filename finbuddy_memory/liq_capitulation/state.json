@@ -1,40 +1,13 @@
 {
-  "positions": {
-    "SUIUSDT": {
-      "symbol": "SUIUSDT",
-      "side": "long",
-      "entry_price": 0.5515,
-      "notional": 200.0,
-      "entry_liq_z": 2.067,
-      "entry_liq_long_usd": 415439.0,
-      "opened_at": "2026-12-15T00:50:01.939669+00:00",
-      "fees_paid": 0.04,
-      "entry_slippage_cost": 0.04,
-      "execution_model": "book_v1",
-      "entry_fill_ratio": 1.0
-    },
-    "TAOUSDT": {
-      "symbol": "TAOUSDT",
-      "side": "long",
-      "entry_price": 144.5,
-      "notional": 200.0,
-      "entry_liq_z": 2.002,
-      "entry_liq_long_usd": 152908.0,
-      "opened_at": "2026-12-15T00:50:02.095270+00:00",
-      "fees_paid": 0.04,
-      "entry_slippage_cost": 0.04,
-      "execution_model": "book_v1",
-      "entry_fill_ratio": 1.0
-    }
-  },
-  "realized_pnl": 12.283698,
+  "positions": {},
+  "realized_pnl": 4.372244,
   "wins": 43,
-  "losses": 46,
-  "last_update": "2026-12-15T06:50:12.987518+00:00",
+  "losses": 48,
+  "last_update": "2026-12-15T07:50:15.718390+00:00",
   "pending_orders": {},
   "execution": {
     "submitted": 61,
-    "filled": 84,
+    "filled": 86,
     "partial": 0,
     "expired": 18,
     "rejected": 0
