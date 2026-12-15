@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:00:01.855407+00:00",
+  "updated": "2026-12-15T20:30:01.180058+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "XRP/USDT:USDT": {
-      "BEAR": {
-        "n": 4,
-        "wins": 2,
-        "losses": 2,
-        "wr": 0.5,
-        "pf": 0.315,
-        "profit_usdt": -1.11,
-        "avg_profit_pct": -0.51
-      }
-    },
     "POL/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -49,6 +38,17 @@
         "pf": null,
         "profit_usdt": 0.64,
         "avg_profit_pct": 1.21
+      }
+    },
+    "XRP/USDT:USDT": {
+      "BEAR": {
+        "n": 3,
+        "wins": 1,
+        "losses": 2,
+        "wr": 0.3333,
+        "pf": 0.093,
+        "profit_usdt": -1.47,
+        "avg_profit_pct": -0.907
       }
     },
     "NEAR/USDT:USDT": {
