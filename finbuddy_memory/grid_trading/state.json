@@ -12,8 +12,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.09878500000000001,
-      "last_price_ts": "2026-12-16T14:40:02.588175+00:00",
+      "last_price": 0.097475,
+      "last_price_ts": "2026-12-16T15:40:03.001762+00:00",
       "execution_model": "book_v1",
       "quote_cash": 59.97,
       "base_qty": 2338.846767459002,
@@ -98,7 +98,7 @@
       },
       "fees_paid": 0.0929874,
       "slippage_cost": 0.0404874,
-      "last_equity": 291.01297792,
+      "last_equity": 287.94908866,
       "closing": false
     },
     "ENA": {
@@ -113,8 +113,8 @@
       "er": 0.022,
       "vol_pct": 1.48,
       "deployed_at": "2026-12-15T15:40:04.572380+00:00",
-      "last_price": 0.099805,
-      "last_price_ts": "2026-12-16T14:40:03.072926+00:00",
+      "last_price": 0.098945,
+      "last_price_ts": "2026-12-16T15:40:03.337010+00:00",
       "execution_model": "book_v1",
       "quote_cash": 152.3718925931,
       "base_qty": 1507.440231101401,
@@ -210,7 +210,7 @@
       },
       "fees_paid": 0.08748348,
       "slippage_cost": 0.03498348,
-      "last_equity": 302.82196486,
+      "last_equity": 301.52556626,
       "closing": false
     },
     "NEAR": {
@@ -225,8 +225,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.1745,
-      "last_price_ts": "2026-12-16T14:40:03.382428+00:00",
+      "last_price": 2.1665,
+      "last_price_ts": "2026-12-16T15:40:03.657440+00:00",
       "execution_model": "book_v1",
       "quote_cash": 184.8037841898,
       "base_qty": 52.274177839647,
@@ -311,12 +311,12 @@
       },
       "fees_paid": 0.09397116,
       "slippage_cost": 0.04147116,
-      "last_equity": 298.4739839,
+      "last_equity": 298.05579048,
       "closing": false
     }
   },
   "realized_pnl": -323.945936,
-  "last_update": "2026-12-16T14:40:03.397020+00:00",
+  "last_update": "2026-12-16T15:40:03.672128+00:00",
   "execution": {
     "submitted": 561,
     "filled": 398,
