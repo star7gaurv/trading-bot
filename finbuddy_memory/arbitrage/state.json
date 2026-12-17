@@ -1,17 +1,17 @@
 {
-  "wallet_usdt": 1648.7638624827557,
-  "realized_pnl": 648.7638624827626,
-  "captures": 9240,
-  "observations": 421217,
-  "last_run": "2026-12-17T22:59:01.813809+00:00",
+  "wallet_usdt": 1658.5578275597188,
+  "realized_pnl": 658.557827559726,
+  "captures": 9259,
+  "observations": 421244,
+  "last_run": "2026-12-17T23:15:01.105097+00:00",
   "execution": {
-    "attempts": 18603,
-    "filled": 8539,
+    "attempts": 18635,
+    "filled": 8558,
     "partial": 149,
-    "rejected": 9915,
+    "rejected": 9928,
     "failed_legs": 149,
     "emergency_hedges": 149,
     "unhedged_events": 0,
-    "execution_loss": 622.19842688
+    "execution_loss": 622.20464208
   }
 }
