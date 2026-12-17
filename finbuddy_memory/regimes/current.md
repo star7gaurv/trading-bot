@@ -2,14 +2,14 @@
 regime: CRASH
 confidence: 0.95
 since: 2026-12-17
-updated: 2026-12-17T00:00:03.497817+00:00
+updated: 2026-12-17T04:00:02.247854+00:00
 ---
 # Current Market Regime: CRASH
 
 **Confidence:** 95.0%
 **Active since:** 2026-12-17
 **Previous regime:** CRASH
-**Last updated:** 2026-12-17T00:00:03.497817+00:00
+**Last updated:** 2026-12-17T04:00:02.247854+00:00
 
 ## Regime Reference
 | Regime | Brain Behavior |
