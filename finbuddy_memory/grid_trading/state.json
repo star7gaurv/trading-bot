@@ -12,8 +12,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.110455,
-      "last_price_ts": "2026-12-19T13:40:02.330643+00:00",
+      "last_price": 0.109565,
+      "last_price_ts": "2026-12-19T14:40:02.993239+00:00",
       "execution_model": "book_v1",
       "quote_cash": 124.4872024762,
       "base_qty": 1739.63258963116,
@@ -76,7 +76,7 @@
       },
       "fees_paid": 0.10589342,
       "slippage_cost": 0.05339342,
-      "last_equity": 316.63832016,
+      "last_equity": 315.09004716,
       "closing": false
     },
     "NEAR": {
@@ -91,8 +91,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.3875,
-      "last_price_ts": "2026-12-19T13:40:02.646642+00:00",
+      "last_price": 2.3804999999999996,
+      "last_price_ts": "2026-12-19T14:40:03.300065+00:00",
       "execution_model": "book_v1",
       "quote_cash": 187.2506762847,
       "base_qty": 52.990963564736,
@@ -155,7 +155,7 @@
       },
       "fees_paid": 0.10645464,
       "slippage_cost": 0.05395464,
-      "last_equity": 313.7666018,
+      "last_equity": 313.39566505,
       "closing": false
     },
     "ENA": {
@@ -170,8 +170,8 @@
       "er": 0.001,
       "vol_pct": 1.52,
       "deployed_at": "2026-12-17T14:40:04.515757+00:00",
-      "last_price": 0.12490499999999999,
-      "last_price_ts": "2026-12-19T13:40:02.953646+00:00",
+      "last_price": 0.124865,
+      "last_price_ts": "2026-12-19T14:40:03.610882+00:00",
       "execution_model": "book_v1",
       "quote_cash": 247.2206772057,
       "base_qty": 501.367801153177,
@@ -256,12 +256,12 @@
       },
       "fees_paid": 0.09446304,
       "slippage_cost": 0.04672939,
-      "last_equity": 309.84402241,
+      "last_equity": 309.8239677,
       "closing": false
     }
   },
   "realized_pnl": -306.555445,
-  "last_update": "2026-12-19T13:40:02.968099+00:00",
+  "last_update": "2026-12-19T14:40:03.625724+00:00",
   "execution": {
     "submitted": 572,
     "filled": 411,
