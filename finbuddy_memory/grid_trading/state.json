@@ -12,11 +12,11 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.108925,
-      "last_price_ts": "2026-12-18T23:40:03.284475+00:00",
+      "last_price": 0.110305,
+      "last_price_ts": "2026-12-19T00:40:03.227112+00:00",
       "execution_model": "book_v1",
-      "quote_cash": 92.2286012381,
-      "base_qty": 2034.74792679399,
+      "quote_cash": 124.4872024762,
+      "base_qty": 1739.63258963116,
       "orders": {
         "b1ad44dda9f54608b606900f4bbb3281": {
           "order_id": "b1ad44dda9f54608b606900f4bbb3281",
@@ -35,17 +35,6 @@
           "side": "buy",
           "requested_notional": 29.979004199160173,
           "limit_price": 0.09318148,
-          "submitted_at": "2026-12-08T19:40:04.325434+00:00",
-          "expires_at": "2026-12-22T19:40:04.325434+00:00",
-          "book_bid": 0.10446,
-          "book_ask": 0.10447
-        },
-        "c25cd81fe6724aca8591ff7601f6cd4d": {
-          "order_id": "c25cd81fe6724aca8591ff7601f6cd4d",
-          "status": "submitted",
-          "side": "sell",
-          "requested_notional": 32.2650542489201,
-          "limit_price": 0.10933032,
           "submitted_at": "2026-12-08T19:40:04.325434+00:00",
           "expires_at": "2026-12-22T19:40:04.325434+00:00",
           "book_bid": 0.10446,
@@ -85,9 +74,9 @@
           "book_ask": 0.10447
         }
       },
-      "fees_paid": 0.09944041,
-      "slippage_cost": 0.04694041,
-      "last_equity": 313.86351916,
+      "fees_paid": 0.10589342,
+      "slippage_cost": 0.05339342,
+      "last_equity": 316.37737528,
       "closing": false
     },
     "NEAR": {
@@ -102,8 +91,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.3505000000000003,
-      "last_price_ts": "2026-12-18T23:40:03.592633+00:00",
+      "last_price": 2.3795,
+      "last_price_ts": "2026-12-19T00:40:03.544106+00:00",
       "execution_model": "book_v1",
       "quote_cash": 154.8187841898,
       "base_qty": 66.291109723918,
@@ -177,7 +166,7 @@
       },
       "fees_paid": 0.09996696,
       "slippage_cost": 0.04746696,
-      "last_equity": 310.6360376,
+      "last_equity": 312.55847978,
       "closing": false
     },
     "ENA": {
@@ -192,11 +181,11 @@
       "er": 0.001,
       "vol_pct": 1.52,
       "deployed_at": "2026-12-17T14:40:04.515757+00:00",
-      "last_price": 0.11988499999999999,
-      "last_price_ts": "2026-12-18T23:40:03.896260+00:00",
+      "last_price": 0.121475,
+      "last_price_ts": "2026-12-19T00:40:03.850860+00:00",
       "execution_model": "book_v1",
-      "quote_cash": 182.3568924019,
-      "base_qty": 1034.085949836367,
+      "quote_cash": 214.7887848038,
+      "base_qty": 763.565006075113,
       "orders": {
         "669a5d3053994e4a9a65a860f2bc4c5c": {
           "order_id": "669a5d3053994e4a9a65a860f2bc4c5c",
@@ -253,17 +242,6 @@
           "book_bid": 0.11417,
           "book_ask": 0.11418
         },
-        "e007ad38253e494fa5f23ab159cceb29": {
-          "order_id": "e007ad38253e494fa5f23ab159cceb29",
-          "status": "submitted",
-          "side": "sell",
-          "requested_notional": 32.43838007795751,
-          "limit_price": 0.11991079,
-          "submitted_at": "2026-12-17T14:40:04.515482+00:00",
-          "expires_at": "2026-12-31T14:40:04.515482+00:00",
-          "book_bid": 0.11417,
-          "book_ask": 0.11418
-        },
         "dce3f18662d44db4992067a5763221a4": {
           "order_id": "dce3f18662d44db4992067a5763221a4",
           "status": "submitted",
@@ -298,17 +276,17 @@
           "book_ask": 0.11418
         }
       },
-      "fees_paid": 0.08148768,
-      "slippage_cost": 0.03375403,
-      "last_equity": 306.3282865,
+      "fees_paid": 0.08797536,
+      "slippage_cost": 0.04024171,
+      "last_equity": 307.54284392,
       "closing": false
     }
   },
   "realized_pnl": -306.555445,
-  "last_update": "2026-12-18T23:40:03.912391+00:00",
+  "last_update": "2026-12-19T00:40:03.865669+00:00",
   "execution": {
     "submitted": 572,
-    "filled": 407,
+    "filled": 409,
     "partial": 0,
     "expired": 16,
     "rejected": 0
