@@ -12,8 +12,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.111535,
-      "last_price_ts": "2026-12-19T04:40:02.141899+00:00",
+      "last_price": 0.11194499999999999,
+      "last_price_ts": "2026-12-19T05:40:02.693093+00:00",
       "execution_model": "book_v1",
       "quote_cash": 124.4872024762,
       "base_qty": 1739.63258963116,
@@ -76,7 +76,7 @@
       },
       "fees_paid": 0.10589342,
       "slippage_cost": 0.05339342,
-      "last_equity": 318.51712336,
+      "last_equity": 319.23037272,
       "closing": false
     },
     "NEAR": {
@@ -91,8 +91,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.4364999999999997,
-      "last_price_ts": "2026-12-19T04:40:02.448363+00:00",
+      "last_price": 2.4545000000000003,
+      "last_price_ts": "2026-12-19T05:40:02.993701+00:00",
       "execution_model": "book_v1",
       "quote_cash": 187.2506762847,
       "base_qty": 52.990963564736,
@@ -155,7 +155,7 @@
       },
       "fees_paid": 0.10645464,
       "slippage_cost": 0.05395464,
-      "last_equity": 316.36315901,
+      "last_equity": 317.31699635,
       "closing": false
     },
     "ENA": {
@@ -170,8 +170,8 @@
       "er": 0.001,
       "vol_pct": 1.52,
       "deployed_at": "2026-12-17T14:40:04.515757+00:00",
-      "last_price": 0.121835,
-      "last_price_ts": "2026-12-19T04:40:02.768316+00:00",
+      "last_price": 0.12134500000000001,
+      "last_price_ts": "2026-12-19T05:40:03.320112+00:00",
       "execution_model": "book_v1",
       "quote_cash": 214.7887848038,
       "base_qty": 763.565006075113,
@@ -267,12 +267,12 @@
       },
       "fees_paid": 0.08797536,
       "slippage_cost": 0.04024171,
-      "last_equity": 307.81772732,
+      "last_equity": 307.44358047,
       "closing": false
     }
   },
   "realized_pnl": -306.555445,
-  "last_update": "2026-12-19T04:40:02.783088+00:00",
+  "last_update": "2026-12-19T05:40:03.336020+00:00",
   "execution": {
     "submitted": 572,
     "filled": 410,
