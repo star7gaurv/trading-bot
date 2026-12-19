@@ -12,8 +12,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.10764499999999999,
-      "last_price_ts": "2026-12-19T18:40:02.276723+00:00",
+      "last_price": 0.108105,
+      "last_price_ts": "2026-12-19T19:40:02.577105+00:00",
       "execution_model": "book_v1",
       "quote_cash": 124.4872024762,
       "base_qty": 1739.63258963116,
@@ -76,7 +76,7 @@
       },
       "fees_paid": 0.10589342,
       "slippage_cost": 0.05339342,
-      "last_equity": 311.74995259,
+      "last_equity": 312.55018358,
       "closing": false
     },
     "NEAR": {
@@ -91,8 +91,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.3615000000000004,
-      "last_price_ts": "2026-12-19T18:40:02.603739+00:00",
+      "last_price": 2.3905000000000003,
+      "last_price_ts": "2026-12-19T19:40:02.881833+00:00",
       "execution_model": "book_v1",
       "quote_cash": 187.2506762847,
       "base_qty": 52.990963564736,
@@ -155,7 +155,7 @@
       },
       "fees_paid": 0.10645464,
       "slippage_cost": 0.05395464,
-      "last_equity": 312.38883674,
+      "last_equity": 313.92557469,
       "closing": false
     },
     "ENA": {
@@ -170,11 +170,11 @@
       "er": 0.001,
       "vol_pct": 1.52,
       "deployed_at": "2026-12-17T14:40:04.515757+00:00",
-      "last_price": 0.125985,
-      "last_price_ts": "2026-12-19T18:40:02.909911+00:00",
+      "last_price": 0.128775,
+      "last_price_ts": "2026-12-19T19:40:03.187385+00:00",
       "execution_model": "book_v1",
-      "quote_cash": 247.2206772057,
-      "base_qty": 501.367801153177,
+      "quote_cash": 279.6525696076,
+      "base_qty": 246.997374478349,
       "orders": {
         "669a5d3053994e4a9a65a860f2bc4c5c": {
           "order_id": "669a5d3053994e4a9a65a860f2bc4c5c",
@@ -231,17 +231,6 @@
           "book_bid": 0.11417,
           "book_ask": 0.11418
         },
-        "3001b134774a407d81034f3125044030": {
-          "order_id": "3001b134774a407d81034f3125044030",
-          "status": "submitted",
-          "side": "sell",
-          "requested_notional": 32.43838007795751,
-          "limit_price": 0.12752418,
-          "submitted_at": "2026-12-17T14:40:04.515482+00:00",
-          "expires_at": "2026-12-31T14:40:04.515482+00:00",
-          "book_bid": 0.11417,
-          "book_ask": 0.11418
-        },
         "1511f9b0da4e4c6f9f6fcce7ebd87983": {
           "order_id": "1511f9b0da4e4c6f9f6fcce7ebd87983",
           "status": "submitted",
@@ -254,17 +243,17 @@
           "book_ask": 0.11418
         }
       },
-      "fees_paid": 0.09446304,
-      "slippage_cost": 0.04672939,
-      "last_equity": 310.38549963,
+      "fees_paid": 0.10095072,
+      "slippage_cost": 0.05321707,
+      "last_equity": 311.45965651,
       "closing": false
     }
   },
   "realized_pnl": -306.555445,
-  "last_update": "2026-12-19T18:40:02.924609+00:00",
+  "last_update": "2026-12-19T19:40:03.202217+00:00",
   "execution": {
     "submitted": 572,
-    "filled": 411,
+    "filled": 412,
     "partial": 0,
     "expired": 16,
     "rejected": 0
