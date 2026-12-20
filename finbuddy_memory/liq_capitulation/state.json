@@ -1,28 +1,27 @@
 {
-  "positions": {},
+  "positions": {
+    "POLUSDT": {
+      "symbol": "POLUSDT",
+      "side": "long",
+      "entry_price": 0.05897,
+      "notional": 200.0,
+      "entry_liq_z": 2.046,
+      "entry_liq_long_usd": 17852.0,
+      "opened_at": "2026-12-20T16:50:02.554483+00:00",
+      "fees_paid": 0.04,
+      "entry_slippage_cost": 0.04,
+      "execution_model": "book_v1",
+      "entry_fill_ratio": 1.0
+    }
+  },
   "realized_pnl": 4.372244,
   "wins": 43,
   "losses": 48,
-  "last_update": "2026-12-20T15:50:16.344203+00:00",
-  "pending_orders": {
-    "POLUSDT": {
-      "order_id": "a093af0e249c4330b8fef15a7703f6aa",
-      "status": "submitted",
-      "side": "buy",
-      "requested_notional": 200.0,
-      "limit_price": 0.05897,
-      "submitted_at": "2026-12-20T15:50:15.706205+00:00",
-      "expires_at": "2026-12-20T17:20:15.706205+00:00",
-      "book_bid": 0.05897,
-      "book_ask": 0.05898,
-      "symbol": "POLUSDT",
-      "liq_long_z": 2.046,
-      "liq_long_usd": 17852.0
-    }
-  },
+  "last_update": "2026-12-20T16:50:15.216492+00:00",
+  "pending_orders": {},
   "execution": {
     "submitted": 62,
-    "filled": 86,
+    "filled": 87,
     "partial": 0,
     "expired": 18,
     "rejected": 0
