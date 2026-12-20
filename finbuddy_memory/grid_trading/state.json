@@ -12,8 +12,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.111345,
-      "last_price_ts": "2026-12-20T19:40:02.583117+00:00",
+      "last_price": 0.11157500000000001,
+      "last_price_ts": "2026-12-20T20:40:02.629357+00:00",
       "execution_model": "book_v1",
       "quote_cash": 189.0044049524,
       "base_qty": 1174.333403779158,
@@ -54,7 +54,7 @@
       },
       "fees_paid": 0.11879944,
       "slippage_cost": 0.06629944,
-      "last_equity": 319.7605578,
+      "last_equity": 320.03065448,
       "closing": false
     },
     "NEAR": {
@@ -69,8 +69,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.3465,
-      "last_price_ts": "2026-12-20T19:40:02.895847+00:00",
+      "last_price": 2.3594999999999997,
+      "last_price_ts": "2026-12-20T20:40:02.930150+00:00",
       "execution_model": "book_v1",
       "quote_cash": 187.2506762847,
       "base_qty": 52.990963564736,
@@ -133,7 +133,7 @@
       },
       "fees_paid": 0.10645464,
       "slippage_cost": 0.05395464,
-      "last_equity": 311.59397229,
+      "last_equity": 312.28285482,
       "closing": false
     },
     "ENA": {
@@ -148,8 +148,8 @@
       "er": 0.118,
       "vol_pct": 1.39,
       "deployed_at": "2026-12-19T21:40:04.180464+00:00",
-      "last_price": 0.12765500000000002,
-      "last_price_ts": "2026-12-20T19:40:03.200536+00:00",
+      "last_price": 0.126915,
+      "last_price_ts": "2026-12-20T20:40:03.234246+00:00",
       "execution_model": "book_v1",
       "quote_cash": 89.955,
       "base_qty": 1582.889109947229,
@@ -245,12 +245,12 @@
       },
       "fees_paid": 0.0869916,
       "slippage_cost": 0.0344916,
-      "last_equity": 292.01870933,
+      "last_equity": 290.84737139,
       "closing": false
     }
   },
   "realized_pnl": -294.470983,
-  "last_update": "2026-12-20T19:40:03.215318+00:00",
+  "last_update": "2026-12-20T20:40:03.249453+00:00",
   "execution": {
     "submitted": 583,
     "filled": 418,
