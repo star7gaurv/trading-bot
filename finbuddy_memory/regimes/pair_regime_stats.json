@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:00:01.555947+00:00",
+  "updated": "2026-12-21T09:30:01.713724+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -91,13 +91,13 @@
         "avg_profit_pct": 0.63
       },
       "BEAR": {
-        "n": 2,
-        "wins": 2,
+        "n": 3,
+        "wins": 3,
         "losses": 0,
         "wr": 1.0,
         "pf": null,
-        "profit_usdt": 0.38,
-        "avg_profit_pct": 0.36
+        "profit_usdt": 1.27,
+        "avg_profit_pct": 0.797
       }
     },
     "AVAX/USDT:USDT": {
@@ -144,13 +144,13 @@
     },
     "BTC/USDT:USDT": {
       "BEAR": {
-        "n": 4,
-        "wins": 1,
+        "n": 5,
+        "wins": 2,
         "losses": 3,
-        "wr": 0.25,
-        "pf": 1.293,
-        "profit_usdt": 0.12,
-        "avg_profit_pct": 0.05
+        "wr": 0.4,
+        "pf": 2.561,
+        "profit_usdt": 0.64,
+        "avg_profit_pct": 0.266
       }
     },
     "UNI/USDT:USDT": {
@@ -219,13 +219,13 @@
     },
     "LTC/USDT:USDT": {
       "BEAR": {
-        "n": 8,
-        "wins": 4,
+        "n": 9,
+        "wins": 5,
         "losses": 4,
-        "wr": 0.5,
-        "pf": 0.94,
-        "profit_usdt": -0.14,
-        "avg_profit_pct": -0.027
+        "wr": 0.5556,
+        "pf": 1.289,
+        "profit_usdt": 0.67,
+        "avg_profit_pct": 0.143
       }
     },
     "ADA/USDT:USDT": {
