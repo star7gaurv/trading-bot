@@ -1,27 +1,13 @@
 {
-  "positions": {
-    "LDOUSDT": {
-      "symbol": "LDOUSDT",
-      "side": "long",
-      "entry_price": 0.2149,
-      "notional": 200.0,
-      "entry_liq_z": 2.163,
-      "entry_liq_long_usd": 62439.0,
-      "opened_at": "2026-12-21T00:50:02.396824+00:00",
-      "fees_paid": 0.04,
-      "entry_slippage_cost": 0.04,
-      "execution_model": "book_v1",
-      "entry_fill_ratio": 1.0
-    }
-  },
-  "realized_pnl": 2.398551,
+  "positions": {},
+  "realized_pnl": 0.181394,
   "wins": 43,
-  "losses": 49,
-  "last_update": "2026-12-21T06:50:14.284120+00:00",
+  "losses": 50,
+  "last_update": "2026-12-21T07:50:15.464360+00:00",
   "pending_orders": {},
   "execution": {
     "submitted": 63,
-    "filled": 89,
+    "filled": 90,
     "partial": 0,
     "expired": 18,
     "rejected": 0
