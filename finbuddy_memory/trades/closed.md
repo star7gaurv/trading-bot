@@ -1164,3 +1164,6 @@
 | 2026-12-04 09:00:46 | ADA/USDT:USDT | SHORT | 6h00m | +1.88% | +1.00 | time_limit_exit | CRASH | freqai_regression_v23_sh |
 | 2026-12-04 10:01:26 | DOT/USDT:USDT | SHORT | 6h01m | +5.26% | +2.79 | exit_signal | CRASH | freqai_regression_v23_sh |
 | 2026-12-04 12:00:39 | ARB/USDT:USDT | SHORT | 6h00m | -0.86% | -0.45 | time_limit_exit | CRASH | freqai_regression_v23_sh |
+| 2026-12-21 09:00:25 | BTC/USDT:USDT | SHORT | 1h00m | +1.13% | +0.52 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-21 09:00:26 | LTC/USDT:USDT | SHORT | 1h00m | +1.51% | +0.81 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-21 09:00:37 | ETH/USDT:USDT | SHORT | 1h00m | +1.67% | +0.89 | exit_signal | BEAR | freqai_regression_v23_sh |
