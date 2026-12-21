@@ -12,8 +12,8 @@
       "er": 0.028,
       "vol_pct": 1.37,
       "deployed_at": "2026-12-08T19:40:04.325727+00:00",
-      "last_price": 0.105155,
-      "last_price_ts": "2026-12-21T14:40:02.594788+00:00",
+      "last_price": 0.10383500000000001,
+      "last_price_ts": "2026-12-21T15:40:02.343157+00:00",
       "execution_model": "book_v1",
       "quote_cash": 189.0044049524,
       "base_qty": 1174.333403779158,
@@ -54,7 +54,7 @@
       },
       "fees_paid": 0.11879944,
       "slippage_cost": 0.06629944,
-      "last_equity": 312.49143403,
+      "last_equity": 310.94131393,
       "closing": false
     },
     "NEAR": {
@@ -69,8 +69,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.2335000000000003,
-      "last_price_ts": "2026-12-21T14:40:02.915131+00:00",
+      "last_price": 2.2155,
+      "last_price_ts": "2026-12-21T15:40:02.664825+00:00",
       "execution_model": "book_v1",
       "quote_cash": 187.2506762847,
       "base_qty": 52.990963564736,
@@ -133,7 +133,7 @@
       },
       "fees_paid": 0.10645464,
       "slippage_cost": 0.05395464,
-      "last_equity": 305.60599341,
+      "last_equity": 304.65215606,
       "closing": false
     },
     "ENA": {
@@ -148,8 +148,8 @@
       "er": 0.118,
       "vol_pct": 1.39,
       "deployed_at": "2026-12-19T21:40:04.180464+00:00",
-      "last_price": 0.122135,
-      "last_price_ts": "2026-12-21T14:40:03.239047+00:00",
+      "last_price": 0.121085,
+      "last_price_ts": "2026-12-21T15:40:03.000250+00:00",
       "execution_model": "book_v1",
       "quote_cash": 59.97,
       "base_qty": 1827.024269869297,
@@ -234,12 +234,12 @@
       },
       "fees_paid": 0.0929874,
       "slippage_cost": 0.0404874,
-      "last_equity": 283.1136092,
+      "last_equity": 281.19523372,
       "closing": false
     }
   },
   "realized_pnl": -294.470983,
-  "last_update": "2026-12-21T14:40:03.253685+00:00",
+  "last_update": "2026-12-21T15:40:03.015815+00:00",
   "execution": {
     "submitted": 583,
     "filled": 419,
