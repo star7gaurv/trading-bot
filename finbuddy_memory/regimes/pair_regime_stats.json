@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:00:01.622904+00:00",
+  "updated": "2026-12-21T14:30:01.366468+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -155,13 +155,13 @@
     },
     "UNI/USDT:USDT": {
       "BEAR": {
-        "n": 8,
-        "wins": 5,
+        "n": 9,
+        "wins": 6,
         "losses": 3,
-        "wr": 0.625,
-        "pf": 1.647,
-        "profit_usdt": 1.91,
-        "avg_profit_pct": 0.465
+        "wr": 0.6667,
+        "pf": 2.01,
+        "profit_usdt": 2.98,
+        "avg_profit_pct": 0.638
       }
     },
     "POL/USDT:USDT": {
