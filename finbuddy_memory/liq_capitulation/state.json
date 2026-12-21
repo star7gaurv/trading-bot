@@ -1,27 +1,28 @@
 {
-  "positions": {
-    "POLUSDT": {
-      "symbol": "POLUSDT",
-      "side": "long",
-      "entry_price": 0.05897,
-      "notional": 200.0,
-      "entry_liq_z": 2.046,
-      "entry_liq_long_usd": 17852.0,
-      "opened_at": "2026-12-20T16:50:02.554483+00:00",
-      "fees_paid": 0.04,
-      "entry_slippage_cost": 0.04,
-      "execution_model": "book_v1",
-      "entry_fill_ratio": 1.0
+  "positions": {},
+  "realized_pnl": 2.398551,
+  "wins": 43,
+  "losses": 49,
+  "last_update": "2026-12-20T23:50:16.553395+00:00",
+  "pending_orders": {
+    "LDOUSDT": {
+      "order_id": "906d9293a74846e8aeedb980fa971d69",
+      "status": "submitted",
+      "side": "buy",
+      "requested_notional": 200.0,
+      "limit_price": 0.2149,
+      "submitted_at": "2026-12-20T23:50:15.981186+00:00",
+      "expires_at": "2026-12-21T01:20:15.981186+00:00",
+      "book_bid": 0.2149,
+      "book_ask": 0.215,
+      "symbol": "LDOUSDT",
+      "liq_long_z": 2.163,
+      "liq_long_usd": 62439.0
     }
   },
-  "realized_pnl": 4.372244,
-  "wins": 43,
-  "losses": 48,
-  "last_update": "2026-12-20T22:50:14.723116+00:00",
-  "pending_orders": {},
   "execution": {
-    "submitted": 62,
-    "filled": 87,
+    "submitted": 63,
+    "filled": 88,
     "partial": 0,
     "expired": 18,
     "rejected": 0
