@@ -1169,3 +1169,4 @@
 | 2026-12-21 09:00:37 | ETH/USDT:USDT | SHORT | 1h00m | +1.67% | +0.89 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-21 14:01:14 | UNI/USDT:USDT | SHORT | 5h00m | +2.02% | +1.07 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-21 16:00:13 | ENA/USDT:USDT | SHORT | 0h49m | +1.50% | +0.81 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-22 00:08:33 | ENA/USDT:USDT | SHORT | 6h08m | -0.81% | -0.44 | time_limit_exit | BEAR | freqai_regression_v23_sh |
