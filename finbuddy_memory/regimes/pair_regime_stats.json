@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:30:01.925917+00:00",
+  "updated": "2026-12-22T21:00:01.682038+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -144,13 +144,13 @@
     },
     "BTC/USDT:USDT": {
       "BEAR": {
-        "n": 6,
+        "n": 7,
         "wins": 2,
-        "losses": 4,
-        "wr": 0.3333,
-        "pf": 1.81,
-        "profit_usdt": 0.47,
-        "avg_profit_pct": 0.157
+        "losses": 5,
+        "wr": 0.2857,
+        "pf": 0.505,
+        "profit_usdt": -1.03,
+        "avg_profit_pct": -0.337
       }
     },
     "UNI/USDT:USDT": {
@@ -324,5 +324,14 @@
       }
     }
   },
-  "blocked": []
+  "blocked": [
+    {
+      "pair": "BTC/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=29% PF=0.51 n=7 profit=-1.03",
+      "n": 7,
+      "wr": 0.2857,
+      "pf": 0.505
+    }
+  ]
 }
