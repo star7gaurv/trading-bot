@@ -1182,3 +1182,4 @@
 | 2026-12-22 17:01:47 | ONDO/USDT:USDT | SHORT | 1h01m | +3.87% | +2.10 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-22 20:41:21 | BTC/USDT:USDT | SHORT | 3h41m | -3.30% | -1.50 | stop_loss | BEAR | freqai_regression_v23_sh |
 | 2026-12-22 21:12:11 | LTC/USDT:USDT | SHORT | 4h11m | -3.90% | -2.11 | stop_loss | BEAR | freqai_regression_v23_sh |
+| 2026-12-22 21:32:11 | DOT/USDT:USDT | SHORT | 2h31m | -4.18% | -2.27 | stop_loss | BEAR | freqai_regression_v23_sh |
