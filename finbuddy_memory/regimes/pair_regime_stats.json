@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:00:02.210338+00:00",
+  "updated": "2026-12-22T17:30:01.365257+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -261,13 +261,13 @@
     },
     "ONDO/USDT:USDT": {
       "BEAR": {
-        "n": 6,
-        "wins": 3,
+        "n": 7,
+        "wins": 4,
         "losses": 3,
-        "wr": 0.5,
-        "pf": 1.649,
-        "profit_usdt": 1.35,
-        "avg_profit_pct": 0.432
+        "wr": 0.5714,
+        "pf": 2.659,
+        "profit_usdt": 3.45,
+        "avg_profit_pct": 0.923
       }
     },
     "DOT/USDT:USDT": {
