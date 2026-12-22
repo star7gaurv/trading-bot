@@ -1173,3 +1173,4 @@
 | 2026-12-22 01:00:34 | BTC/USDT:USDT | SHORT | 6h00m | -0.39% | -0.17 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-22 01:00:42 | LDO/USDT:USDT | SHORT | 5h00m | +1.81% | +0.97 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-22 03:00:25 | LTC/USDT:USDT | SHORT | 6h00m | -1.12% | -0.60 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-22 04:00:31 | UNI/USDT:USDT | SHORT | 6h00m | -1.70% | -0.87 | time_limit_exit | BEAR | freqai_regression_v23_sh |
