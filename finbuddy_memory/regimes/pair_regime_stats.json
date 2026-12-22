@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:00:01.781767+00:00",
+  "updated": "2026-12-22T05:30:01.492007+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -62,13 +62,13 @@
     },
     "TAO/USDT:USDT": {
       "BEAR": {
-        "n": 11,
+        "n": 12,
         "wins": 6,
-        "losses": 5,
-        "wr": 0.5455,
-        "pf": 1.14,
-        "profit_usdt": 0.62,
-        "avg_profit_pct": 0.113
+        "losses": 6,
+        "wr": 0.5,
+        "pf": 1.125,
+        "profit_usdt": 0.56,
+        "avg_profit_pct": 0.095
       },
       "CRASH": {
         "n": 1,
@@ -250,13 +250,13 @@
     },
     "ENA/USDT:USDT": {
       "BEAR": {
-        "n": 3,
-        "wins": 1,
+        "n": 4,
+        "wins": 2,
         "losses": 2,
-        "wr": 0.3333,
-        "pf": 0.215,
-        "profit_usdt": -2.95,
-        "avg_profit_pct": -1.833
+        "wr": 0.5,
+        "pf": 0.38,
+        "profit_usdt": -2.33,
+        "avg_profit_pct": -1.09
       }
     },
     "ONDO/USDT:USDT": {
@@ -272,13 +272,13 @@
     },
     "DOT/USDT:USDT": {
       "BEAR": {
-        "n": 1,
-        "wins": 1,
+        "n": 2,
+        "wins": 2,
         "losses": 0,
         "wr": 1.0,
         "pf": null,
-        "profit_usdt": 2.04,
-        "avg_profit_pct": 3.88
+        "profit_usdt": 2.34,
+        "avg_profit_pct": 2.22
       },
       "CRASH": {
         "n": 1,
