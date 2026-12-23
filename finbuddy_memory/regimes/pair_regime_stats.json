@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:00:01.552113+00:00",
+  "updated": "2026-12-23T14:30:01.759782+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -42,13 +42,13 @@
     },
     "TAO/USDT:USDT": {
       "BEAR": {
-        "n": 12,
-        "wins": 6,
+        "n": 13,
+        "wins": 7,
         "losses": 6,
-        "wr": 0.5,
-        "pf": 1.125,
-        "profit_usdt": 0.56,
-        "avg_profit_pct": 0.095
+        "wr": 0.5385,
+        "pf": 1.209,
+        "profit_usdt": 0.94,
+        "avg_profit_pct": 0.142
       },
       "CRASH": {
         "n": 1,
@@ -199,13 +199,13 @@
     },
     "LTC/USDT:USDT": {
       "BEAR": {
-        "n": 11,
-        "wins": 5,
+        "n": 12,
+        "wins": 6,
         "losses": 6,
-        "wr": 0.4545,
-        "pf": 0.594,
-        "profit_usdt": -2.04,
-        "avg_profit_pct": -0.339
+        "wr": 0.5,
+        "pf": 0.666,
+        "profit_usdt": -1.68,
+        "avg_profit_pct": -0.254
       }
     },
     "ADA/USDT:USDT": {
