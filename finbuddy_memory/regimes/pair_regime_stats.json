@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:00:01.723608+00:00",
+  "updated": "2026-12-23T22:30:01.713854+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -71,13 +71,13 @@
         "avg_profit_pct": 0.63
       },
       "BEAR": {
-        "n": 4,
+        "n": 5,
         "wins": 4,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 2.39,
-        "avg_profit_pct": 1.12
+        "losses": 1,
+        "wr": 0.8,
+        "pf": 2.043,
+        "profit_usdt": 1.22,
+        "avg_profit_pct": 0.45
       }
     },
     "AVAX/USDT:USDT": {
@@ -104,13 +104,13 @@
     },
     "ARB/USDT:USDT": {
       "BEAR": {
-        "n": 8,
+        "n": 9,
         "wins": 6,
-        "losses": 2,
-        "wr": 0.75,
-        "pf": 2.789,
-        "profit_usdt": 2.2,
-        "avg_profit_pct": 0.517
+        "losses": 3,
+        "wr": 0.6667,
+        "pf": 1.294,
+        "profit_usdt": 0.78,
+        "avg_profit_pct": 0.164
       },
       "CRASH": {
         "n": 1,
@@ -325,13 +325,13 @@
     },
     "SUI/USDT:USDT": {
       "BEAR": {
-        "n": 2,
+        "n": 3,
         "wins": 2,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.7,
-        "avg_profit_pct": 0.655
+        "losses": 1,
+        "wr": 0.6667,
+        "pf": 0.753,
+        "profit_usdt": -0.23,
+        "avg_profit_pct": -0.14
       }
     }
   },
