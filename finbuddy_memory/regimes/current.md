@@ -2,14 +2,14 @@
 regime: BEAR
 confidence: 0.8
 since: 2026-12-23
-updated: 2026-12-23T04:00:02.948399+00:00
+updated: 2026-12-23T08:00:03.289778+00:00
 ---
 # Current Market Regime: BEAR
 
 **Confidence:** 80.0%
 **Active since:** 2026-12-23
 **Previous regime:** BEAR
-**Last updated:** 2026-12-23T04:00:02.948399+00:00
+**Last updated:** 2026-12-23T08:00:03.289778+00:00
 
 ## Regime Reference
 | Regime | Brain Behavior |
