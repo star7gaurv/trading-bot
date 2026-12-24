@@ -1,5 +1,5 @@
 # Cortexa — Master Context
-Last updated: 2026-12-24 19:30 UTC
+Last updated: 2026-12-24 19:45 UTC
 
 ## Current Regime
 Regime: **BEAR** | Confidence: 80.0% | Since: 2026-12-24
@@ -10,11 +10,11 @@ BTC Dominance: 54.26%
 News Sentiment: 100.0% bullish
 
 ## Bot Performance
-Total Trades: 1585 | Win Rate: 46.1% | Total P&L: -4.37%
+Total Trades: 1585 | Win Rate: 46.1% | Total P&L: -4.38%
 
 ## Open Trades (2)
 - LTC/USDT:USDT: Entry 42.10 | Current 41.79 | P&L: 0.70%
-- FET/USDT:USDT: Entry 0.08 | Current 0.08 | P&L: 0.27%
+- FET/USDT:USDT: Entry 0.08 | Current 0.08 | P&L: 0.02%
 ## Risk Flags
 - None
 
