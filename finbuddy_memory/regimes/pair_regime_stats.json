@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:00:01.271487+00:00",
+  "updated": "2026-12-24T10:30:01.379553+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,46 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "ETH/USDT:USDT": {
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.33,
-        "avg_profit_pct": 0.63
-      },
-      "BEAR": {
-        "n": 5,
-        "wins": 4,
-        "losses": 1,
-        "wr": 0.8,
-        "pf": 2.043,
-        "profit_usdt": 1.22,
-        "avg_profit_pct": 0.45
-      }
-    },
-    "NEAR/USDT:USDT": {
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.18,
-        "avg_profit_pct": 0.34
-      },
-      "BEAR": {
-        "n": 3,
-        "wins": 1,
-        "losses": 2,
-        "wr": 0.3333,
-        "pf": 0.276,
-        "profit_usdt": -2.89,
-        "avg_profit_pct": -1.893
-      }
-    },
     "TAO/USDT:USDT": {
       "CRASH": {
         "n": 1,
@@ -155,6 +115,17 @@
         "avg_profit_pct": -0.017
       }
     },
+    "ETH/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 4,
+        "losses": 1,
+        "wr": 0.8,
+        "pf": 2.043,
+        "profit_usdt": 1.22,
+        "avg_profit_pct": 0.45
+      }
+    },
     "LDO/USDT:USDT": {
       "BEAR": {
         "n": 5,
@@ -177,13 +148,13 @@
     },
     "FET/USDT:USDT": {
       "BEAR": {
-        "n": 2,
+        "n": 3,
         "wins": 0,
-        "losses": 2,
+        "losses": 3,
         "wr": 0.0,
         "pf": 0.0,
-        "profit_usdt": -1.44,
-        "avg_profit_pct": -1.345
+        "profit_usdt": -2.13,
+        "avg_profit_pct": -1.33
       }
     },
     "1000PEPE/USDT:USDT": {
@@ -226,6 +197,17 @@
         "pf": null,
         "profit_usdt": 1.0,
         "avg_profit_pct": 1.88
+      }
+    },
+    "NEAR/USDT:USDT": {
+      "BEAR": {
+        "n": 3,
+        "wins": 1,
+        "losses": 2,
+        "wr": 0.3333,
+        "pf": 0.276,
+        "profit_usdt": -2.89,
+        "avg_profit_pct": -1.893
       }
     },
     "ENA/USDT:USDT": {
