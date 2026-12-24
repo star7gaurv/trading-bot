@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:00:02.244425+00:00",
+  "updated": "2026-12-24T05:30:02.043347+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,26 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 13,
-        "wins": 7,
-        "losses": 6,
-        "wr": 0.5385,
-        "pf": 1.209,
-        "profit_usdt": 0.94,
-        "avg_profit_pct": 0.142
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 1.68,
-        "avg_profit_pct": 3.14
-      }
-    },
     "ETH/USDT:USDT": {
       "CRASH": {
         "n": 1,
@@ -67,6 +47,26 @@
         "pf": 0.276,
         "profit_usdt": -2.89,
         "avg_profit_pct": -1.893
+      }
+    },
+    "TAO/USDT:USDT": {
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 1.68,
+        "avg_profit_pct": 3.14
+      },
+      "BEAR": {
+        "n": 12,
+        "wins": 7,
+        "losses": 5,
+        "wr": 0.5833,
+        "pf": 1.287,
+        "profit_usdt": 1.21,
+        "avg_profit_pct": 0.196
       }
     },
     "AVAX/USDT:USDT": {
