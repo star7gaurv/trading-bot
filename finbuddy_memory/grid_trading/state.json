@@ -12,8 +12,8 @@
       "er": 0.106,
       "vol_pct": 1.46,
       "deployed_at": "2026-12-15T15:40:05.612349+00:00",
-      "last_price": 2.2605,
-      "last_price_ts": "2026-12-24T11:40:02.303645+00:00",
+      "last_price": 2.2535,
+      "last_price_ts": "2026-12-24T12:40:02.797781+00:00",
       "execution_model": "book_v1",
       "quote_cash": 157.2656762847,
       "base_qty": 67.517602074095,
@@ -65,7 +65,7 @@
       },
       "fees_paid": 0.11245044,
       "slippage_cost": 0.05995044,
-      "last_equity": 309.88921577,
+      "last_equity": 309.41659256,
       "closing": false
     },
     "ENA": {
@@ -80,8 +80,8 @@
       "er": 0.118,
       "vol_pct": 1.39,
       "deployed_at": "2026-12-19T21:40:04.180464+00:00",
-      "last_price": 0.13303500000000001,
-      "last_price_ts": "2026-12-24T11:40:02.965286+00:00",
+      "last_price": 0.133685,
+      "last_price_ts": "2026-12-24T12:40:03.149225+00:00",
       "execution_model": "book_v1",
       "quote_cash": 29.985,
       "base_qty": 2080.372063711035,
@@ -155,7 +155,7 @@
       },
       "fees_paid": 0.0989832,
       "slippage_cost": 0.0464832,
-      "last_equity": 306.7472975,
+      "last_equity": 308.09953934,
       "closing": false
     },
     "FET": {
@@ -170,8 +170,8 @@
       "er": 0.037,
       "vol_pct": 1.13,
       "deployed_at": "2026-12-22T20:40:03.895896+00:00",
-      "last_price": 0.081345,
-      "last_price_ts": "2026-12-24T11:40:03.274011+00:00",
+      "last_price": 0.081525,
+      "last_price_ts": "2026-12-24T12:40:03.478017+00:00",
       "execution_model": "book_v1",
       "quote_cash": 121.4080491966,
       "base_qty": 2216.674492035305,
@@ -256,12 +256,12 @@
       },
       "fees_paid": 0.09328347,
       "slippage_cost": 0.04078347,
-      "last_equity": 301.72343575,
+      "last_equity": 302.12243716,
       "closing": false
     }
   },
   "realized_pnl": -284.013801,
-  "last_update": "2026-12-24T11:40:03.288662+00:00",
+  "last_update": "2026-12-24T12:40:03.492630+00:00",
   "execution": {
     "submitted": 594,
     "filled": 426,
