@@ -1205,3 +1205,4 @@
 | 2026-12-25 04:00:30 | TAO/USDT:USDT | SHORT | 6h00m | -0.69% | -0.36 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-25 04:01:00 | FET/USDT:USDT | SHORT | 6h00m | -1.93% | -1.03 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-25 18:00:24 | ARB/USDT:USDT | SHORT | 4h00m | +1.97% | +1.04 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-25 19:01:20 | LTC/USDT:USDT | SHORT | 2h00m | +0.25% | +0.13 | exit_signal | BEAR | freqai_regression_v23_sh |
