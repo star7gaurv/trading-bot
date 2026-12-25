@@ -1201,3 +1201,6 @@
 | 2026-12-25 02:00:22 | ETH/USDT:USDT | SHORT | 6h00m | -2.58% | -1.34 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-25 02:00:27 | ADA/USDT:USDT | SHORT | 6h00m | -2.21% | -1.18 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-25 02:00:23 | SUI/USDT:USDT | SHORT | 6h00m | -2.65% | -1.41 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-25 04:01:35 | ARB/USDT:USDT | SHORT | 6h01m | -0.84% | -0.45 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-25 04:00:30 | TAO/USDT:USDT | SHORT | 6h00m | -0.69% | -0.36 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-25 04:01:00 | FET/USDT:USDT | SHORT | 6h00m | -1.93% | -1.03 | time_limit_exit | BEAR | freqai_regression_v23_sh |
