@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:00:02.082956+00:00",
+  "updated": "2026-12-25T04:30:01.564577+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -33,13 +33,13 @@
     },
     "ARB/USDT:USDT": {
       "BEAR": {
-        "n": 9,
+        "n": 10,
         "wins": 6,
-        "losses": 3,
-        "wr": 0.6667,
-        "pf": 1.294,
-        "profit_usdt": 0.78,
-        "avg_profit_pct": 0.164
+        "losses": 4,
+        "wr": 0.6,
+        "pf": 1.106,
+        "profit_usdt": 0.33,
+        "avg_profit_pct": 0.064
       },
       "CRASH": {
         "n": 1,
@@ -64,13 +64,13 @@
     },
     "TAO/USDT:USDT": {
       "BEAR": {
-        "n": 12,
+        "n": 13,
         "wins": 7,
-        "losses": 5,
-        "wr": 0.5833,
-        "pf": 1.287,
-        "profit_usdt": 1.21,
-        "avg_profit_pct": 0.196
+        "losses": 6,
+        "wr": 0.5385,
+        "pf": 1.186,
+        "profit_usdt": 0.85,
+        "avg_profit_pct": 0.128
       }
     },
     "BTC/USDT:USDT": {
@@ -139,13 +139,13 @@
     },
     "FET/USDT:USDT": {
       "BEAR": {
-        "n": 4,
+        "n": 5,
         "wins": 1,
-        "losses": 3,
-        "wr": 0.25,
-        "pf": 0.056,
-        "profit_usdt": -2.01,
-        "avg_profit_pct": -0.943
+        "losses": 4,
+        "wr": 0.2,
+        "pf": 0.038,
+        "profit_usdt": -3.04,
+        "avg_profit_pct": -1.14
       }
     },
     "1000PEPE/USDT:USDT": {
@@ -309,6 +309,14 @@
     }
   },
   "blocked": [
+    {
+      "pair": "FET/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=20% PF=0.04 n=5 profit=-3.04",
+      "n": 5,
+      "wr": 0.2,
+      "pf": 0.038
+    },
     {
       "pair": "BTC/USDT:USDT",
       "regime": "BEAR",

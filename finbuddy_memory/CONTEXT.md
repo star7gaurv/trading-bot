@@ -1,12 +1,12 @@
 # Cortexa — Master Context
-Last updated: 2026-12-25 04:15 UTC
+Last updated: 2026-12-25 04:30 UTC
 
 ## Current Regime
 Regime: **BEAR** | Confidence: 80.0% | Since: 2026-12-25
 
 ## Market Sentiment
 Fear & Greed: 15 (Extreme Fear)
-BTC Dominance: 54.43%
+BTC Dominance: 54.41%
 News Sentiment: 100.0% bullish
 
 ## Bot Performance
