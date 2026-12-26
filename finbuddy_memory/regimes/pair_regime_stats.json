@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:00:01.587422+00:00",
+  "updated": "2026-12-26T17:30:01.331415+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -97,13 +97,13 @@
     },
     "POL/USDT:USDT": {
       "BEAR": {
-        "n": 3,
-        "wins": 2,
+        "n": 4,
+        "wins": 3,
         "losses": 1,
-        "wr": 0.6667,
-        "pf": 0.933,
-        "profit_usdt": -0.02,
-        "avg_profit_pct": -0.017
+        "wr": 0.75,
+        "pf": 0.967,
+        "profit_usdt": -0.01,
+        "avg_profit_pct": -0.007
       }
     },
     "ETH/USDT:USDT": {
@@ -214,13 +214,13 @@
     },
     "ONDO/USDT:USDT": {
       "BEAR": {
-        "n": 9,
-        "wins": 6,
+        "n": 10,
+        "wins": 7,
         "losses": 3,
-        "wr": 0.6667,
-        "pf": 3.457,
-        "profit_usdt": 5.11,
-        "avg_profit_pct": 1.067
+        "wr": 0.7,
+        "pf": 3.76,
+        "profit_usdt": 5.74,
+        "avg_profit_pct": 1.079
       }
     },
     "APT/USDT:USDT": {
@@ -287,13 +287,13 @@
     },
     "WIF/USDT:USDT": {
       "BEAR": {
-        "n": 2,
-        "wins": 1,
+        "n": 3,
+        "wins": 2,
         "losses": 1,
-        "wr": 0.5,
-        "pf": 5.4,
-        "profit_usdt": 0.66,
-        "avg_profit_pct": 0.63
+        "wr": 0.6667,
+        "pf": 7.467,
+        "profit_usdt": 0.97,
+        "avg_profit_pct": 0.617
       }
     },
     "SUI/USDT:USDT": {
