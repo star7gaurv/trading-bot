@@ -1,5 +1,5 @@
 # Cortexa — Master Context
-Last updated: 2026-12-26 22:00 UTC
+Last updated: 2026-12-26 22:15 UTC
 
 ## Current Regime
 Regime: **BEAR** | Confidence: 80.0% | Since: 2026-12-26
@@ -10,17 +10,17 @@ BTC Dominance: 55.3%
 News Sentiment: 100.0% bullish
 
 ## Bot Performance
-Total Trades: 1633 | Win Rate: 46.0% | Total P&L: -4.7%
+Total Trades: 1634 | Win Rate: 46.0% | Total P&L: -4.89%
 
 ## Open Trades (8)
-- FIL/USDT:USDT: Entry 0.44 | Current 0.44 | P&L: 0.47%
-- POL/USDT:USDT: Entry 0.06 | Current 0.06 | P&L: 0.11%
-- WIF/USDT:USDT: Entry 0.11 | Current 0.11 | P&L: 0.41%
-- ENA/USDT:USDT: Entry 0.13 | Current 0.13 | P&L: -0.31%
-- ONDO/USDT:USDT: Entry 0.15 | Current 0.15 | P&L: 0.74%
-- ADA/USDT:USDT: Entry 0.13 | Current 0.13 | P&L: 0.59%
-- RENDER/USDT:USDT: Entry 1.01 | Current 1.01 | P&L: -0.04%
-- DOT/USDT:USDT: Entry 0.54 | Current 0.54 | P&L: 0.03%
+- POL/USDT:USDT: Entry 0.06 | Current 0.06 | P&L: -0.23%
+- WIF/USDT:USDT: Entry 0.11 | Current 0.11 | P&L: 0.05%
+- ENA/USDT:USDT: Entry 0.13 | Current 0.13 | P&L: -1.20%
+- ONDO/USDT:USDT: Entry 0.15 | Current 0.15 | P&L: 0.41%
+- ADA/USDT:USDT: Entry 0.13 | Current 0.13 | P&L: 0.27%
+- RENDER/USDT:USDT: Entry 1.01 | Current 1.02 | P&L: -0.34%
+- DOT/USDT:USDT: Entry 0.54 | Current 0.54 | P&L: -0.54%
+- LTC/USDT:USDT: Entry 42.14 | Current 42.13 | P&L: -0.08%
 ## Risk Flags
 - None
 
