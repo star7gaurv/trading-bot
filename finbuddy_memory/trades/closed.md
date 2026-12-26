@@ -1209,3 +1209,4 @@
 | 2026-12-26 00:00:19 | SUI/USDT:USDT | SHORT | 6h00m | -1.29% | -0.68 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-26 01:00:28 | ARB/USDT:USDT | SHORT | 6h00m | -2.26% | -1.20 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-26 01:00:28 | FIL/USDT:USDT | SHORT | 6h00m | -0.55% | -0.29 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-26 01:37:23 | LDO/USDT:USDT | SHORT | 6h35m | -2.15% | -1.14 | time_limit_exit | BEAR | freqai_regression_v23_sh |
