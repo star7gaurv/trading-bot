@@ -1215,3 +1215,5 @@
 | 2026-12-26 04:01:42 | LTC/USDT:USDT | SHORT | 6h01m | +0.89% | +0.47 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-26 06:00:34 | APT/USDT:USDT | SHORT | 6h00m | +1.46% | +0.77 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-26 06:00:54 | ONDO/USDT:USDT | SHORT | 6h00m | +2.66% | +1.41 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-26 08:04:16 | WIF/USDT:USDT | SHORT | 4h03m | +1.54% | +0.81 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-26 08:00:35 | DOT/USDT:USDT | SHORT | 3h59m | +1.94% | +1.02 | exit_signal | BEAR | freqai_regression_v23_sh |
