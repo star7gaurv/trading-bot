@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:00:01.740885+00:00",
+  "updated": "2026-12-26T23:30:01.686758+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -11,13 +11,13 @@
   "stats": {
     "AVAX/USDT:USDT": {
       "BEAR": {
-        "n": 5,
-        "wins": 3,
+        "n": 4,
+        "wins": 2,
         "losses": 2,
-        "wr": 0.6,
-        "pf": 0.315,
-        "profit_usdt": -1.22,
-        "avg_profit_pct": -0.454
+        "wr": 0.5,
+        "pf": 0.264,
+        "profit_usdt": -1.31,
+        "avg_profit_pct": -0.61
       }
     },
     "SOL/USDT:USDT": {
