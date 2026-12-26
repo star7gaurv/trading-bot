@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:00:01.539422+00:00",
+  "updated": "2026-12-26T13:30:02.119075+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -298,13 +298,13 @@
     },
     "SUI/USDT:USDT": {
       "BEAR": {
-        "n": 5,
-        "wins": 2,
+        "n": 6,
+        "wins": 3,
         "losses": 3,
-        "wr": 0.4,
-        "pf": 0.232,
-        "profit_usdt": -2.32,
-        "avg_profit_pct": -0.872
+        "wr": 0.5,
+        "pf": 0.308,
+        "profit_usdt": -2.09,
+        "avg_profit_pct": -0.655
       }
     },
     "FIL/USDT:USDT": {
