@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:30:01.249165+00:00",
+  "updated": "2026-12-26T02:00:01.643227+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -119,13 +119,13 @@
     },
     "LDO/USDT:USDT": {
       "BEAR": {
-        "n": 5,
+        "n": 6,
         "wins": 2,
-        "losses": 3,
-        "wr": 0.4,
-        "pf": 0.645,
-        "profit_usdt": -0.75,
-        "avg_profit_pct": -0.284
+        "losses": 4,
+        "wr": 0.3333,
+        "pf": 0.418,
+        "profit_usdt": -1.89,
+        "avg_profit_pct": -0.595
       },
       "CRASH": {
         "n": 1,
@@ -335,6 +335,14 @@
       "n": 7,
       "wr": 0.2857,
       "pf": 0.505
+    },
+    {
+      "pair": "LDO/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=33% PF=0.42 n=6 profit=-1.89",
+      "n": 6,
+      "wr": 0.3333,
+      "pf": 0.418
     }
   ]
 }
