@@ -2,8 +2,8 @@
   "wallet_usdt": 1656.9370809165616,
   "realized_pnl": 656.9370809165684,
   "captures": 9352,
-  "observations": 459061,
-  "last_run": "2026-12-26T12:15:01.750313+00:00",
+  "observations": 459122,
+  "last_run": "2026-12-26T12:30:01.462707+00:00",
   "execution": {
     "attempts": 21231,
     "filled": 8651,
