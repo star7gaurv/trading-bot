@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:00:01.679468+00:00",
+  "updated": "2026-12-27T22:30:02.097555+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,28 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "XRP/USDT:USDT": {
-      "BEAR": {
-        "n": 3,
-        "wins": 1,
-        "losses": 2,
-        "wr": 0.3333,
-        "pf": 0.101,
-        "profit_usdt": -1.34,
-        "avg_profit_pct": -0.83
-      }
-    },
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 13,
-        "wins": 7,
-        "losses": 6,
-        "wr": 0.5385,
-        "pf": 1.186,
-        "profit_usdt": 0.85,
-        "avg_profit_pct": 0.128
-      }
-    },
     "BTC/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -137,6 +115,17 @@
         "avg_profit_pct": -0.86
       }
     },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 12,
+        "wins": 7,
+        "losses": 5,
+        "wr": 0.5833,
+        "pf": 1.448,
+        "profit_usdt": 1.68,
+        "avg_profit_pct": 0.267
+      }
+    },
     "FET/USDT:USDT": {
       "BEAR": {
         "n": 5,
@@ -168,6 +157,17 @@
         "pf": 0.568,
         "profit_usdt": -3.33,
         "avg_profit_pct": -0.322
+      }
+    },
+    "XRP/USDT:USDT": {
+      "BEAR": {
+        "n": 2,
+        "wins": 0,
+        "losses": 2,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -1.49,
+        "avg_profit_pct": -1.39
       }
     },
     "ADA/USDT:USDT": {
