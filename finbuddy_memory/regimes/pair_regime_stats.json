@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:00:01.540444+00:00",
+  "updated": "2026-12-27T05:30:01.744908+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "AVAX/USDT:USDT": {
-      "BEAR": {
-        "n": 4,
-        "wins": 2,
-        "losses": 2,
-        "wr": 0.5,
-        "pf": 0.264,
-        "profit_usdt": -1.31,
-        "avg_profit_pct": -0.61
-      }
-    },
     "SOL/USDT:USDT": {
       "BEAR": {
         "n": 8,
@@ -82,6 +71,17 @@
         "pf": 0.505,
         "profit_usdt": -1.03,
         "avg_profit_pct": -0.337
+      }
+    },
+    "AVAX/USDT:USDT": {
+      "BEAR": {
+        "n": 3,
+        "wins": 2,
+        "losses": 1,
+        "wr": 0.6667,
+        "pf": 1.88,
+        "profit_usdt": 0.22,
+        "avg_profit_pct": 0.157
       }
     },
     "UNI/USDT:USDT": {
