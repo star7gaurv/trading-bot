@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:30:01.829634+00:00",
+  "updated": "2026-12-27T21:00:01.783123+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -11,13 +11,13 @@
   "stats": {
     "SOL/USDT:USDT": {
       "BEAR": {
-        "n": 9,
+        "n": 10,
         "wins": 4,
-        "losses": 5,
-        "wr": 0.4444,
-        "pf": 0.533,
-        "profit_usdt": -0.85,
-        "avg_profit_pct": -0.177
+        "losses": 6,
+        "wr": 0.4,
+        "pf": 0.415,
+        "profit_usdt": -1.37,
+        "avg_profit_pct": -0.259
       }
     },
     "ARB/USDT:USDT": {
