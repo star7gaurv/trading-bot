@@ -1241,3 +1241,5 @@
 | 2026-12-27 12:00:31 | WIF/USDT:USDT | SHORT | 6h00m | -1.56% | -0.83 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-27 13:00:34 | FIL/USDT:USDT | SHORT | 6h00m | -1.11% | -0.59 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-27 13:08:24 | SOL/USDT:USDT | SHORT | 6h00m | -0.57% | -0.30 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-27 14:25:21 | RENDER/USDT:USDT | SHORT | 6h04m | -0.43% | -0.23 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-27 14:23:26 | ADA/USDT:USDT | SHORT | 4h10m | +0.59% | +0.31 | exit_signal | BEAR | freqai_regression_v23_sh |
