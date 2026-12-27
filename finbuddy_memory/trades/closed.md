@@ -1232,3 +1232,5 @@
 | 2026-12-27 01:03:10 | ADA/USDT:USDT | SHORT | 4h38m | +1.12% | +0.59 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-27 01:04:50 | RENDER/USDT:USDT | SHORT | 3h42m | +0.75% | +0.40 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-27 01:00:27 | SUI/USDT:USDT | SHORT | 0h49m | +0.79% | +0.42 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-27 07:00:30 | POL/USDT:USDT | SHORT | 6h00m | -1.46% | -0.77 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-27 07:08:04 | NEAR/USDT:USDT | SHORT | 6h04m | -0.76% | -0.39 | time_limit_exit | BEAR | freqai_regression_v23_sh |
