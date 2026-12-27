@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:00:01.783123+00:00",
+  "updated": "2026-12-27T21:30:01.185976+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,37 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "SOL/USDT:USDT": {
-      "BEAR": {
-        "n": 10,
-        "wins": 4,
-        "losses": 6,
-        "wr": 0.4,
-        "pf": 0.415,
-        "profit_usdt": -1.37,
-        "avg_profit_pct": -0.259
-      }
-    },
-    "ARB/USDT:USDT": {
-      "BEAR": {
-        "n": 12,
-        "wins": 7,
-        "losses": 5,
-        "wr": 0.5833,
-        "pf": 1.04,
-        "profit_usdt": 0.17,
-        "avg_profit_pct": 0.029
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 0,
-        "losses": 1,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -0.45,
-        "avg_profit_pct": -0.86
-      }
-    },
     "XRP/USDT:USDT": {
       "BEAR": {
         "n": 3,
@@ -117,6 +86,17 @@
         "avg_profit_pct": -0.055
       }
     },
+    "SOL/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 4,
+        "losses": 5,
+        "wr": 0.4444,
+        "pf": 0.735,
+        "profit_usdt": -0.35,
+        "avg_profit_pct": -0.074
+      }
+    },
     "LDO/USDT:USDT": {
       "BEAR": {
         "n": 6,
@@ -135,6 +115,26 @@
         "pf": null,
         "profit_usdt": 1.24,
         "avg_profit_pct": 2.34
+      }
+    },
+    "ARB/USDT:USDT": {
+      "BEAR": {
+        "n": 11,
+        "wins": 7,
+        "losses": 4,
+        "wr": 0.6364,
+        "pf": 1.33,
+        "profit_usdt": 1.11,
+        "avg_profit_pct": 0.191
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 0,
+        "losses": 1,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.45,
+        "avg_profit_pct": -0.86
       }
     },
     "FET/USDT:USDT": {
@@ -172,13 +172,13 @@
     },
     "ADA/USDT:USDT": {
       "BEAR": {
-        "n": 5,
-        "wins": 3,
+        "n": 6,
+        "wins": 4,
         "losses": 2,
-        "wr": 0.6,
-        "pf": 0.85,
-        "profit_usdt": -0.18,
-        "avg_profit_pct": -0.062
+        "wr": 0.6667,
+        "pf": 1.317,
+        "profit_usdt": 0.38,
+        "avg_profit_pct": 0.127
       },
       "CRASH": {
         "n": 1,
