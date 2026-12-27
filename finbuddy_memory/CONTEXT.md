@@ -1,26 +1,26 @@
 # Cortexa — Master Context
-Last updated: 2026-12-27 09:45 UTC
+Last updated: 2026-12-27 10:00 UTC
 
 ## Current Regime
 Regime: **BEAR** | Confidence: 80.0% | Since: 2026-12-27
 
 ## Market Sentiment
 Fear & Greed: 16 (Extreme Fear)
-BTC Dominance: 55.44%
+BTC Dominance: 55.4%
 News Sentiment: 100.0% bullish
 
 ## Bot Performance
-Total Trades: 1646 | Win Rate: 46.1% | Total P&L: -5.19%
+Total Trades: 1646 | Win Rate: 46.1% | Total P&L: -5.18%
 
 ## Open Trades (8)
-- XRP/USDT:USDT: Entry 0.80 | Current 0.81 | P&L: -0.50%
-- SUI/USDT:USDT: Entry 0.56 | Current 0.58 | P&L: -2.14%
-- ONDO/USDT:USDT: Entry 0.15 | Current 0.15 | P&L: -0.96%
-- LTC/USDT:USDT: Entry 41.80 | Current 42.40 | P&L: -1.55%
-- WIF/USDT:USDT: Entry 0.11 | Current 0.11 | P&L: -1.38%
-- FIL/USDT:USDT: Entry 0.44 | Current 0.44 | P&L: -1.27%
-- SOL/USDT:USDT: Entry 60.14 | Current 60.42 | P&L: -0.50%
-- RENDER/USDT:USDT: Entry 1.02 | Current 1.02 | P&L: -0.43%
+- XRP/USDT:USDT: Entry 0.80 | Current 0.81 | P&L: -0.32%
+- SUI/USDT:USDT: Entry 0.56 | Current 0.58 | P&L: -2.11%
+- ONDO/USDT:USDT: Entry 0.15 | Current 0.15 | P&L: -1.16%
+- LTC/USDT:USDT: Entry 41.80 | Current 42.45 | P&L: -1.67%
+- WIF/USDT:USDT: Entry 0.11 | Current 0.11 | P&L: -1.47%
+- FIL/USDT:USDT: Entry 0.44 | Current 0.44 | P&L: -1.06%
+- SOL/USDT:USDT: Entry 60.14 | Current 60.28 | P&L: -0.27%
+- RENDER/USDT:USDT: Entry 1.02 | Current 1.02 | P&L: -0.53%
 ## Risk Flags
 - None
 
