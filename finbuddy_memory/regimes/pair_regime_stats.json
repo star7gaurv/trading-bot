@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:00:01.593075+00:00",
+  "updated": "2026-12-27T10:30:02.012381+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -42,13 +42,13 @@
     },
     "XRP/USDT:USDT": {
       "BEAR": {
-        "n": 2,
+        "n": 3,
         "wins": 1,
-        "losses": 1,
-        "wr": 0.5,
-        "pf": 0.115,
-        "profit_usdt": -1.16,
-        "avg_profit_pct": -1.07
+        "losses": 2,
+        "wr": 0.3333,
+        "pf": 0.101,
+        "profit_usdt": -1.34,
+        "avg_profit_pct": -0.83
       }
     },
     "TAO/USDT:USDT": {
@@ -214,13 +214,13 @@
     },
     "ONDO/USDT:USDT": {
       "BEAR": {
-        "n": 10,
+        "n": 11,
         "wins": 7,
-        "losses": 3,
-        "wr": 0.7,
-        "pf": 3.76,
-        "profit_usdt": 5.74,
-        "avg_profit_pct": 1.079
+        "losses": 4,
+        "wr": 0.6364,
+        "pf": 2.823,
+        "profit_usdt": 5.05,
+        "avg_profit_pct": 0.864
       }
     },
     "APT/USDT:USDT": {
@@ -298,13 +298,13 @@
     },
     "SUI/USDT:USDT": {
       "BEAR": {
-        "n": 8,
+        "n": 9,
         "wins": 4,
-        "losses": 4,
-        "wr": 0.5,
-        "pf": 0.431,
-        "profit_usdt": -1.78,
-        "avg_profit_pct": -0.419
+        "losses": 5,
+        "wr": 0.4444,
+        "pf": 0.317,
+        "profit_usdt": -2.91,
+        "avg_profit_pct": -0.608
       }
     },
     "FIL/USDT:USDT": {
