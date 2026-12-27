@@ -1237,3 +1237,5 @@
 | 2026-12-27 10:02:43 | XRP/USDT:USDT | SHORT | 6h02m | -0.35% | -0.18 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-27 10:01:53 | SUI/USDT:USDT | SHORT | 6h01m | -2.12% | -1.13 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-27 10:02:33 | ONDO/USDT:USDT | SHORT | 6h02m | -1.29% | -0.69 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-27 12:00:31 | LTC/USDT:USDT | SHORT | 6h00m | -2.02% | -1.07 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-27 12:00:31 | WIF/USDT:USDT | SHORT | 6h00m | -1.56% | -0.83 | time_limit_exit | BEAR | freqai_regression_v23_sh |
