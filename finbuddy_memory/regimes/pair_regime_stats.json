@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:00:02.140231+00:00",
+  "updated": "2026-12-28T17:30:02.027263+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -128,13 +128,13 @@
     },
     "LTC/USDT:USDT": {
       "BEAR": {
-        "n": 19,
-        "wins": 9,
+        "n": 20,
+        "wins": 10,
         "losses": 10,
-        "wr": 0.4737,
-        "pf": 0.568,
-        "profit_usdt": -3.33,
-        "avg_profit_pct": -0.322
+        "wr": 0.5,
+        "pf": 0.704,
+        "profit_usdt": -2.28,
+        "avg_profit_pct": -0.208
       }
     },
     "BTC/USDT:USDT": {
