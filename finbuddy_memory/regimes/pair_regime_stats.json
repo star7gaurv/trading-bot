@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:00:01.280261+00:00",
+  "updated": "2026-12-28T05:30:01.750119+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "UNI/USDT:USDT": {
-      "BEAR": {
-        "n": 10,
-        "wins": 6,
-        "losses": 4,
-        "wr": 0.6,
-        "pf": 1.552,
-        "profit_usdt": 2.11,
-        "avg_profit_pct": 0.404
-      }
-    },
     "POL/USDT:USDT": {
       "BEAR": {
         "n": 6,
@@ -102,6 +91,17 @@
         "pf": 1.448,
         "profit_usdt": 1.68,
         "avg_profit_pct": 0.267
+      }
+    },
+    "UNI/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 5,
+        "losses": 4,
+        "wr": 0.5556,
+        "pf": 1.419,
+        "profit_usdt": 1.6,
+        "avg_profit_pct": 0.341
       }
     },
     "FET/USDT:USDT": {
@@ -245,13 +245,13 @@
     },
     "DOT/USDT:USDT": {
       "BEAR": {
-        "n": 11,
-        "wins": 7,
+        "n": 12,
+        "wins": 8,
         "losses": 4,
-        "wr": 0.6364,
-        "pf": 1.382,
-        "profit_usdt": 1.35,
-        "avg_profit_pct": 0.243
+        "wr": 0.6667,
+        "pf": 1.467,
+        "profit_usdt": 1.65,
+        "avg_profit_pct": 0.27
       },
       "CRASH": {
         "n": 1,
