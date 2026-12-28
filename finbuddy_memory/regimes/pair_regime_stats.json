@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:00:01.982295+00:00",
+  "updated": "2026-12-28T14:30:02.167231+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,37 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "LDO/USDT:USDT": {
-      "BEAR": {
-        "n": 6,
-        "wins": 2,
-        "losses": 4,
-        "wr": 0.3333,
-        "pf": 0.418,
-        "profit_usdt": -1.89,
-        "avg_profit_pct": -0.595
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 1.24,
-        "avg_profit_pct": 2.34
-      }
-    },
-    "SOL/USDT:USDT": {
-      "BEAR": {
-        "n": 9,
-        "wins": 4,
-        "losses": 5,
-        "wr": 0.4444,
-        "pf": 1.068,
-        "profit_usdt": 0.09,
-        "avg_profit_pct": 0.019
-      }
-    },
     "ARB/USDT:USDT": {
       "BEAR": {
         "n": 11,
@@ -80,6 +49,26 @@
         "pf": 1.419,
         "profit_usdt": 1.6,
         "avg_profit_pct": 0.341
+      }
+    },
+    "LDO/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 1,
+        "losses": 4,
+        "wr": 0.2,
+        "pf": 0.298,
+        "profit_usdt": -2.28,
+        "avg_profit_pct": -0.86
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 1.24,
+        "avg_profit_pct": 2.34
       }
     },
     "FET/USDT:USDT": {
@@ -124,6 +113,17 @@
         "pf": 0.052,
         "profit_usdt": -1.28,
         "avg_profit_pct": -0.484
+      }
+    },
+    "SOL/USDT:USDT": {
+      "BEAR": {
+        "n": 8,
+        "wins": 3,
+        "losses": 5,
+        "wr": 0.375,
+        "pf": 0.735,
+        "profit_usdt": -0.35,
+        "avg_profit_pct": -0.082
       }
     },
     "LTC/USDT:USDT": {
@@ -342,10 +342,10 @@
     {
       "pair": "LDO/USDT:USDT",
       "regime": "BEAR",
-      "reason": "WR=33% PF=0.42 n=6 profit=-1.89",
-      "n": 6,
-      "wr": 0.3333,
-      "pf": 0.418
+      "reason": "WR=20% PF=0.30 n=5 profit=-2.28",
+      "n": 5,
+      "wr": 0.2,
+      "pf": 0.298
     },
     {
       "pair": "BTC/USDT:USDT",
