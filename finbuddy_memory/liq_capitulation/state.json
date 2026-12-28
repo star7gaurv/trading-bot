@@ -3,28 +3,13 @@
   "realized_pnl": 0.181394,
   "wins": 43,
   "losses": 50,
-  "last_update": "2026-12-28T08:50:14.463899+00:00",
-  "pending_orders": {
-    "LDOUSDT": {
-      "order_id": "b01558f3f3394ec699b74c04725506e7",
-      "status": "submitted",
-      "side": "buy",
-      "requested_notional": 200.0,
-      "limit_price": 0.2102,
-      "submitted_at": "2026-12-28T07:50:15.340888+00:00",
-      "expires_at": "2026-12-28T09:20:15.340888+00:00",
-      "book_bid": 0.2102,
-      "book_ask": 0.2104,
-      "symbol": "LDOUSDT",
-      "liq_long_z": 2.034,
-      "liq_long_usd": 48455.0
-    }
-  },
+  "last_update": "2026-12-28T09:50:16.271723+00:00",
+  "pending_orders": {},
   "execution": {
     "submitted": 64,
     "filled": 90,
     "partial": 0,
-    "expired": 18,
+    "expired": 19,
     "rejected": 0
   }
 }
