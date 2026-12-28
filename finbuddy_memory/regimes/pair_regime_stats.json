@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:00:02.136754+00:00",
+  "updated": "2026-12-28T23:30:01.840020+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "ETH/USDT:USDT": {
-      "BEAR": {
-        "n": 6,
-        "wins": 4,
-        "losses": 2,
-        "wr": 0.6667,
-        "pf": 1.0,
-        "profit_usdt": 0.0,
-        "avg_profit_pct": -0.013
-      }
-    },
     "1000PEPE/USDT:USDT": {
       "BEAR": {
         "n": 3,
@@ -294,6 +283,17 @@
         "pf": 1.407,
         "profit_usdt": 0.5,
         "avg_profit_pct": 0.16
+      }
+    },
+    "ETH/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 3,
+        "losses": 2,
+        "wr": 0.6,
+        "pf": 0.928,
+        "profit_usdt": -0.18,
+        "avg_profit_pct": -0.086
       }
     },
     "SUI/USDT:USDT": {
