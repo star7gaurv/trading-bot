@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:00:01.801280+00:00",
+  "updated": "2026-12-28T16:30:01.857408+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -117,13 +117,13 @@
     },
     "SOL/USDT:USDT": {
       "BEAR": {
-        "n": 8,
+        "n": 9,
         "wins": 3,
-        "losses": 5,
-        "wr": 0.375,
-        "pf": 0.735,
-        "profit_usdt": -0.35,
-        "avg_profit_pct": -0.082
+        "losses": 6,
+        "wr": 0.3333,
+        "pf": 0.674,
+        "profit_usdt": -0.47,
+        "avg_profit_pct": -0.099
       }
     },
     "LTC/USDT:USDT": {
@@ -354,6 +354,14 @@
       "n": 6,
       "wr": 0.3333,
       "pf": 0.561
+    },
+    {
+      "pair": "SOL/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=33% PF=0.67 n=9 profit=-0.47",
+      "n": 9,
+      "wr": 0.3333,
+      "pf": 0.674
     }
   ]
 }
