@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:00:01.774495+00:00",
+  "updated": "2026-12-29T08:30:01.523533+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,37 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "ARB/USDT:USDT": {
-      "BEAR": {
-        "n": 10,
-        "wins": 6,
-        "losses": 4,
-        "wr": 0.6,
-        "pf": 1.066,
-        "profit_usdt": 0.23,
-        "avg_profit_pct": 0.044
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 0,
-        "losses": 1,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -0.45,
-        "avg_profit_pct": -0.86
-      }
-    },
-    "LTC/USDT:USDT": {
-      "BEAR": {
-        "n": 20,
-        "wins": 10,
-        "losses": 10,
-        "wr": 0.5,
-        "pf": 0.699,
-        "profit_usdt": -2.33,
-        "avg_profit_pct": -0.212
-      }
-    },
     "UNI/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -84,6 +53,17 @@
         "avg_profit_pct": -0.883
       }
     },
+    "LTC/USDT:USDT": {
+      "BEAR": {
+        "n": 19,
+        "wins": 9,
+        "losses": 10,
+        "wr": 0.4737,
+        "pf": 0.662,
+        "profit_usdt": -2.62,
+        "avg_profit_pct": -0.251
+      }
+    },
     "ADA/USDT:USDT": {
       "BEAR": {
         "n": 6,
@@ -102,6 +82,26 @@
         "pf": null,
         "profit_usdt": 1.0,
         "avg_profit_pct": 1.88
+      }
+    },
+    "ARB/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 5,
+        "losses": 4,
+        "wr": 0.5556,
+        "pf": 0.994,
+        "profit_usdt": -0.02,
+        "avg_profit_pct": -0.003
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 0,
+        "losses": 1,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.45,
+        "avg_profit_pct": -0.86
       }
     },
     "NEAR/USDT:USDT": {
