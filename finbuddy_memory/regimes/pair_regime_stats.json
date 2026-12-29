@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:30:01.252346+00:00",
+  "updated": "2026-12-29T10:00:01.684928+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -95,13 +95,13 @@
     },
     "TAO/USDT:USDT": {
       "BEAR": {
-        "n": 9,
-        "wins": 4,
+        "n": 10,
+        "wins": 5,
         "losses": 5,
-        "wr": 0.4444,
-        "pf": 1.075,
-        "profit_usdt": 0.28,
-        "avg_profit_pct": 0.067
+        "wr": 0.5,
+        "pf": 1.291,
+        "profit_usdt": 1.09,
+        "avg_profit_pct": 0.213
       }
     },
     "SOL/USDT:USDT": {
