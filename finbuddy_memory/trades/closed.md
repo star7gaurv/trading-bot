@@ -1260,3 +1260,4 @@
 | 2026-12-29 01:02:23 | NEAR/USDT:USDT | SHORT | 6h02m | -2.47% | -1.26 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 03:06:16 | ETH/USDT:USDT | SHORT | 6h05m | -1.26% | -0.66 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 03:10:36 | WIF/USDT:USDT | SHORT | 6h10m | -1.52% | -0.81 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-29 03:43:51 | LDO/USDT:USDT | SHORT | 4h43m | -4.84% | -2.58 | stop_loss | BEAR | freqai_regression_v23_sh |
