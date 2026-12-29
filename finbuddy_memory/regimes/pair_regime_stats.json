@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:00:01.271394+00:00",
+  "updated": "2026-12-29T09:30:01.252346+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,28 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "UNI/USDT:USDT": {
-      "BEAR": {
-        "n": 7,
-        "wins": 4,
-        "losses": 3,
-        "wr": 0.5714,
-        "pf": 1.401,
-        "profit_usdt": 1.5,
-        "avg_profit_pct": 0.411
-      }
-    },
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 10,
-        "wins": 5,
-        "losses": 5,
-        "wr": 0.5,
-        "pf": 1.253,
-        "profit_usdt": 0.95,
-        "avg_profit_pct": 0.185
-      }
-    },
     "1000PEPE/USDT:USDT": {
       "BEAR": {
         "n": 2,
@@ -115,6 +93,17 @@
         "avg_profit_pct": -1.782
       }
     },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 4,
+        "losses": 5,
+        "wr": 0.4444,
+        "pf": 1.075,
+        "profit_usdt": 0.28,
+        "avg_profit_pct": 0.067
+      }
+    },
     "SOL/USDT:USDT": {
       "BEAR": {
         "n": 8,
@@ -135,6 +124,17 @@
         "pf": null,
         "profit_usdt": 0.47,
         "avg_profit_pct": 0.475
+      }
+    },
+    "UNI/USDT:USDT": {
+      "BEAR": {
+        "n": 6,
+        "wins": 3,
+        "losses": 3,
+        "wr": 0.5,
+        "pf": 1.131,
+        "profit_usdt": 0.49,
+        "avg_profit_pct": 0.152
       }
     },
     "ENA/USDT:USDT": {
@@ -172,13 +172,13 @@
     },
     "APT/USDT:USDT": {
       "BEAR": {
-        "n": 3,
-        "wins": 1,
+        "n": 4,
+        "wins": 2,
         "losses": 2,
-        "wr": 0.3333,
-        "pf": 1.711,
-        "profit_usdt": 0.32,
-        "avg_profit_pct": 0.207
+        "wr": 0.5,
+        "pf": 3.511,
+        "profit_usdt": 1.13,
+        "avg_profit_pct": 0.537
       },
       "CRASH": {
         "n": 1,
@@ -214,13 +214,13 @@
     },
     "DOT/USDT:USDT": {
       "BEAR": {
-        "n": 13,
+        "n": 14,
         "wins": 9,
-        "losses": 4,
-        "wr": 0.6923,
-        "pf": 1.592,
-        "profit_usdt": 2.09,
-        "avg_profit_pct": 0.313
+        "losses": 5,
+        "wr": 0.6429,
+        "pf": 1.54,
+        "profit_usdt": 1.97,
+        "avg_profit_pct": 0.274
       },
       "CRASH": {
         "n": 1,
