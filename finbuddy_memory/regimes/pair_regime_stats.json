@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:00:01.695896+00:00",
+  "updated": "2026-12-29T20:30:01.588472+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -298,13 +298,13 @@
     },
     "RENDER/USDT:USDT": {
       "BEAR": {
-        "n": 4,
-        "wins": 2,
+        "n": 5,
+        "wins": 3,
         "losses": 2,
-        "wr": 0.5,
-        "pf": 0.513,
-        "profit_usdt": -0.57,
-        "avg_profit_pct": -0.268
+        "wr": 0.6,
+        "pf": 1.137,
+        "profit_usdt": 0.16,
+        "avg_profit_pct": 0.062
       }
     },
     "XRP/USDT:USDT": {
