@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:00:02.155544+00:00",
+  "updated": "2026-12-29T06:30:02.144730+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,26 +9,15 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 11,
-        "wins": 6,
-        "losses": 5,
-        "wr": 0.5455,
-        "pf": 1.277,
-        "profit_usdt": 1.04,
-        "avg_profit_pct": 0.183
-      }
-    },
     "ARB/USDT:USDT": {
       "BEAR": {
-        "n": 9,
+        "n": 10,
         "wins": 6,
-        "losses": 3,
-        "wr": 0.6667,
-        "pf": 1.202,
-        "profit_usdt": 0.62,
-        "avg_profit_pct": 0.131
+        "losses": 4,
+        "wr": 0.6,
+        "pf": 1.066,
+        "profit_usdt": 0.23,
+        "avg_profit_pct": 0.044
       },
       "CRASH": {
         "n": 1,
@@ -42,13 +31,13 @@
     },
     "LTC/USDT:USDT": {
       "BEAR": {
-        "n": 19,
+        "n": 20,
         "wins": 10,
-        "losses": 9,
-        "wr": 0.5263,
-        "pf": 0.711,
-        "profit_usdt": -2.2,
-        "avg_profit_pct": -0.211
+        "losses": 10,
+        "wr": 0.5,
+        "pf": 0.699,
+        "profit_usdt": -2.33,
+        "avg_profit_pct": -0.212
       }
     },
     "UNI/USDT:USDT": {
@@ -60,6 +49,17 @@
         "pf": 1.401,
         "profit_usdt": 1.5,
         "avg_profit_pct": 0.411
+      }
+    },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 10,
+        "wins": 5,
+        "losses": 5,
+        "wr": 0.5,
+        "pf": 1.253,
+        "profit_usdt": 0.95,
+        "avg_profit_pct": 0.185
       }
     },
     "1000PEPE/USDT:USDT": {
@@ -320,13 +320,13 @@
     },
     "RENDER/USDT:USDT": {
       "BEAR": {
-        "n": 2,
+        "n": 3,
         "wins": 1,
-        "losses": 1,
-        "wr": 0.5,
-        "pf": 1.739,
-        "profit_usdt": 0.17,
-        "avg_profit_pct": 0.16
+        "losses": 2,
+        "wr": 0.3333,
+        "pf": 0.342,
+        "profit_usdt": -0.77,
+        "avg_profit_pct": -0.48
       }
     }
   },
