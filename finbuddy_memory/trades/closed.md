@@ -1271,3 +1271,6 @@
 | 2026-12-29 11:13:23 | WIF/USDT:USDT | SHORT | 6h02m | +1.52% | +0.80 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 11:00:19 | BTC/USDT:USDT | SHORT | 3h57m | +1.19% | +0.58 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 11:00:26 | XRP/USDT:USDT | SHORT | 1h53m | +1.05% | +0.55 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-29 16:00:56 | APT/USDT:USDT | SHORT | 6h00m | +0.30% | +0.16 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-29 16:00:56 | RENDER/USDT:USDT | SHORT | 6h00m | +0.37% | +0.20 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-29 16:01:36 | POL/USDT:USDT | SHORT | 3h01m | +1.03% | +0.55 | exit_signal | BEAR | freqai_regression_v23_sh |
