@@ -1267,3 +1267,4 @@
 | 2026-12-29 07:03:11 | XRP/USDT:USDT | SHORT | 6h00m | +0.13% | +0.07 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 09:06:35 | DOT/USDT:USDT | SHORT | 6h00m | -0.23% | -0.12 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 09:10:50 | APT/USDT:USDT | SHORT | 6h00m | +1.53% | +0.81 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-29 09:44:20 | TAO/USDT:USDT | SHORT | 6h00m | +1.53% | +0.81 | time_limit_exit | BEAR | freqai_regression_v23_sh |
