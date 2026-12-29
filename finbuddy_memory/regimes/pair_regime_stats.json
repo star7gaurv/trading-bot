@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:00:01.749272+00:00",
+  "updated": "2026-12-29T11:30:01.909584+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -11,13 +11,13 @@
   "stats": {
     "XRP/USDT:USDT": {
       "BEAR": {
-        "n": 3,
-        "wins": 1,
+        "n": 4,
+        "wins": 2,
         "losses": 2,
-        "wr": 0.3333,
-        "pf": 0.047,
-        "profit_usdt": -1.42,
-        "avg_profit_pct": -0.883
+        "wr": 0.5,
+        "pf": 0.416,
+        "profit_usdt": -0.87,
+        "avg_profit_pct": -0.4
       }
     },
     "1000PEPE/USDT:USDT": {
@@ -203,13 +203,13 @@
     },
     "BTC/USDT:USDT": {
       "BEAR": {
-        "n": 5,
-        "wins": 2,
+        "n": 6,
+        "wins": 3,
         "losses": 3,
-        "wr": 0.4,
-        "pf": 0.59,
-        "profit_usdt": -0.73,
-        "avg_profit_pct": -0.372
+        "wr": 0.5,
+        "pf": 0.916,
+        "profit_usdt": -0.15,
+        "avg_profit_pct": -0.112
       }
     },
     "DOT/USDT:USDT": {
@@ -276,13 +276,13 @@
     },
     "WIF/USDT:USDT": {
       "BEAR": {
-        "n": 7,
-        "wins": 3,
+        "n": 8,
+        "wins": 4,
         "losses": 4,
-        "wr": 0.4286,
-        "pf": 0.848,
-        "profit_usdt": -0.31,
-        "avg_profit_pct": -0.08
+        "wr": 0.5,
+        "pf": 1.24,
+        "profit_usdt": 0.49,
+        "avg_profit_pct": 0.12
       }
     },
     "ETH/USDT:USDT": {
