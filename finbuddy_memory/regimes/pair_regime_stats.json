@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:00:01.748694+00:00",
+  "updated": "2026-12-30T00:30:02.019603+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -192,13 +192,13 @@
     },
     "DOT/USDT:USDT": {
       "BEAR": {
-        "n": 14,
+        "n": 15,
         "wins": 9,
-        "losses": 5,
-        "wr": 0.6429,
-        "pf": 1.54,
-        "profit_usdt": 1.97,
-        "avg_profit_pct": 0.274
+        "losses": 6,
+        "wr": 0.6,
+        "pf": 1.511,
+        "profit_usdt": 1.9,
+        "avg_profit_pct": 0.247
       },
       "CRASH": {
         "n": 1,
