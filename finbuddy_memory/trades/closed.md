@@ -1277,3 +1277,4 @@
 | 2026-12-29 19:10:39 | FET/USDT:USDT | SHORT | 6h00m | +1.37% | +0.73 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 20:01:27 | RENDER/USDT:USDT | SHORT | 3h01m | +1.38% | +0.73 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-29 23:00:35 | BTC/USDT:USDT | SHORT | 6h00m | -0.02% | -0.01 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-30 00:00:38 | DOT/USDT:USDT | SHORT | 6h00m | -0.13% | -0.07 | time_limit_exit | BEAR | freqai_regression_v23_sh |
