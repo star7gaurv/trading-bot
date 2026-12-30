@@ -1281,3 +1281,5 @@
 | 2026-12-30 02:00:36 | FIL/USDT:USDT | SHORT | 6h00m | -0.39% | -0.21 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-30 04:00:35 | POL/USDT:USDT | SHORT | 6h00m | +0.76% | +0.40 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-30 05:20:52 | SOL/USDT:USDT | SHORT | 6h20m | -1.01% | -0.53 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-30 06:00:44 | FET/USDT:USDT | SHORT | 6h00m | -2.28% | -1.21 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-30 06:00:49 | BTC/USDT:USDT | SHORT | 6h00m | -1.34% | -0.64 | time_limit_exit | BEAR | freqai_regression_v23_sh |
