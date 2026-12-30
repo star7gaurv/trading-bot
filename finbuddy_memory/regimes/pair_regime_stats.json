@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:30:02.028981+00:00",
+  "updated": "2026-12-30T06:00:02.212961+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "SOL/USDT:USDT": {
-      "BEAR": {
-        "n": 8,
-        "wins": 3,
-        "losses": 5,
-        "wr": 0.375,
-        "pf": 0.74,
-        "profit_usdt": -0.34,
-        "avg_profit_pct": -0.081
-      }
-    },
     "ARB/USDT:USDT": {
       "BEAR": {
         "n": 8,
@@ -102,6 +91,17 @@
         "pf": 1.686,
         "profit_usdt": 1.97,
         "avg_profit_pct": 0.42
+      }
+    },
+    "SOL/USDT:USDT": {
+      "BEAR": {
+        "n": 8,
+        "wins": 3,
+        "losses": 5,
+        "wr": 0.375,
+        "pf": 0.66,
+        "profit_usdt": -0.5,
+        "avg_profit_pct": -0.122
       }
     },
     "ENA/USDT:USDT": {
@@ -335,6 +335,14 @@
       "n": 5,
       "wr": 0.2,
       "pf": 0.174
+    },
+    {
+      "pair": "SOL/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=38% PF=0.66 n=8 profit=-0.50",
+      "n": 8,
+      "wr": 0.375,
+      "pf": 0.66
     }
   ]
 }
