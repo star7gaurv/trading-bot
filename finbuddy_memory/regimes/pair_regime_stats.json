@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:00:02.097526+00:00",
+  "updated": "2026-12-30T04:30:01.718325+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "NEAR/USDT:USDT": {
-      "BEAR": {
-        "n": 5,
-        "wins": 1,
-        "losses": 4,
-        "wr": 0.2,
-        "pf": 0.195,
-        "profit_usdt": -4.54,
-        "avg_profit_pct": -1.782
-      }
-    },
     "TAO/USDT:USDT": {
       "BEAR": {
         "n": 10,
@@ -168,15 +157,26 @@
         "avg_profit_pct": 1.21
       }
     },
+    "NEAR/USDT:USDT": {
+      "BEAR": {
+        "n": 4,
+        "wins": 1,
+        "losses": 3,
+        "wr": 0.25,
+        "pf": 0.243,
+        "profit_usdt": -3.42,
+        "avg_profit_pct": -1.698
+      }
+    },
     "POL/USDT:USDT": {
       "BEAR": {
-        "n": 5,
-        "wins": 2,
+        "n": 6,
+        "wins": 3,
         "losses": 3,
-        "wr": 0.4,
-        "pf": 0.415,
-        "profit_usdt": -0.79,
-        "avg_profit_pct": -0.3
+        "wr": 0.5,
+        "pf": 0.711,
+        "profit_usdt": -0.39,
+        "avg_profit_pct": -0.123
       }
     },
     "BTC/USDT:USDT": {
@@ -335,14 +335,6 @@
       "n": 5,
       "wr": 0.2,
       "pf": 0.174
-    },
-    {
-      "pair": "NEAR/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=20% PF=0.20 n=5 profit=-4.54",
-      "n": 5,
-      "wr": 0.2,
-      "pf": 0.195
     }
   ]
 }
