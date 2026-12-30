@@ -1,5 +1,5 @@
 # Cortexa — Master Context
-Last updated: 2026-12-30 13:30 UTC
+Last updated: 2026-12-30 13:45 UTC
 
 ## Current Regime
 Regime: **BEAR** | Confidence: 80.0% | Since: 2026-12-30
@@ -13,7 +13,7 @@ News Sentiment: 100.0% bullish
 Total Trades: 1708 | Win Rate: 46.5% | Total P&L: -5.18%
 
 ## Open Trades (1)
-- XRP/USDT:USDT: Entry 0.76 | Current 0.75 | P&L: 0.11%
+- XRP/USDT:USDT: Entry 0.76 | Current 0.75 | P&L: 0.03%
 ## Risk Flags
 - None
 
