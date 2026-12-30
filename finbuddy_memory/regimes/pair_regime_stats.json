@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:00:01.466367+00:00",
+  "updated": "2026-12-30T05:30:02.028981+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 10,
-        "wins": 5,
-        "losses": 5,
-        "wr": 0.5,
-        "pf": 1.291,
-        "profit_usdt": 1.09,
-        "avg_profit_pct": 0.213
-      }
-    },
     "SOL/USDT:USDT": {
       "BEAR": {
         "n": 8,
@@ -102,6 +91,17 @@
         "pf": 1.131,
         "profit_usdt": 0.49,
         "avg_profit_pct": 0.152
+      }
+    },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 5,
+        "losses": 4,
+        "wr": 0.5556,
+        "pf": 1.686,
+        "profit_usdt": 1.97,
+        "avg_profit_pct": 0.42
       }
     },
     "ENA/USDT:USDT": {
