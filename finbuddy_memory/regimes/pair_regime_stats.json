@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:30:01.822690+00:00",
+  "updated": "2026-12-30T12:00:02.182488+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "AVAX/USDT:USDT": {
-      "BEAR": {
-        "n": 2,
-        "wins": 2,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.47,
-        "avg_profit_pct": 0.475
-      }
-    },
     "ARB/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -221,6 +210,17 @@
         "avg_profit_pct": 2.34
       }
     },
+    "AVAX/USDT:USDT": {
+      "BEAR": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.35,
+        "avg_profit_pct": 0.71
+      }
+    },
     "LINK/USDT:USDT": {
       "BEAR": {
         "n": 3,
@@ -265,13 +265,13 @@
     },
     "ETH/USDT:USDT": {
       "BEAR": {
-        "n": 6,
+        "n": 7,
         "wins": 3,
-        "losses": 3,
-        "wr": 0.5,
-        "pf": 0.735,
-        "profit_usdt": -0.84,
-        "avg_profit_pct": -0.282
+        "losses": 4,
+        "wr": 0.4286,
+        "pf": 0.628,
+        "profit_usdt": -1.38,
+        "avg_profit_pct": -0.39
       }
     },
     "SUI/USDT:USDT": {
