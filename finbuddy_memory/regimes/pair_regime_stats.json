@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:00:01.994766+00:00",
+  "updated": "2026-12-30T23:30:01.147494+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "UNI/USDT:USDT": {
-      "BEAR": {
-        "n": 5,
-        "wins": 2,
-        "losses": 3,
-        "wr": 0.4,
-        "pf": 0.909,
-        "profit_usdt": -0.34,
-        "avg_profit_pct": -0.14
-      }
-    },
     "ENA/USDT:USDT": {
       "BEAR": {
         "n": 4,
@@ -137,6 +126,17 @@
         "pf": 0.671,
         "profit_usdt": -0.8,
         "avg_profit_pct": -0.254
+      }
+    },
+    "UNI/USDT:USDT": {
+      "BEAR": {
+        "n": 4,
+        "wins": 2,
+        "losses": 2,
+        "wr": 0.5,
+        "pf": 2.677,
+        "profit_usdt": 2.13,
+        "avg_profit_pct": 1.045
       }
     },
     "DOT/USDT:USDT": {
