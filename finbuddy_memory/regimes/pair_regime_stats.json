@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:00:02.213666+00:00",
+  "updated": "2026-12-30T19:30:01.894756+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,28 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 9,
-        "wins": 5,
-        "losses": 4,
-        "wr": 0.5556,
-        "pf": 1.686,
-        "profit_usdt": 1.97,
-        "avg_profit_pct": 0.42
-      }
-    },
-    "SOL/USDT:USDT": {
-      "BEAR": {
-        "n": 8,
-        "wins": 3,
-        "losses": 5,
-        "wr": 0.375,
-        "pf": 0.66,
-        "profit_usdt": -0.5,
-        "avg_profit_pct": -0.122
-      }
-    },
     "UNI/USDT:USDT": {
       "BEAR": {
         "n": 5,
@@ -51,6 +29,17 @@
         "pf": 0.38,
         "profit_usdt": -2.33,
         "avg_profit_pct": -1.09
+      }
+    },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 8,
+        "wins": 4,
+        "losses": 4,
+        "wr": 0.5,
+        "pf": 1.474,
+        "profit_usdt": 1.36,
+        "avg_profit_pct": 0.329
       }
     },
     "ONDO/USDT:USDT": {
@@ -126,6 +115,17 @@
         "pf": 0.312,
         "profit_usdt": -2.12,
         "avg_profit_pct": -0.571
+      }
+    },
+    "SOL/USDT:USDT": {
+      "BEAR": {
+        "n": 7,
+        "wins": 2,
+        "losses": 5,
+        "wr": 0.2857,
+        "pf": 0.497,
+        "profit_usdt": -0.74,
+        "avg_profit_pct": -0.204
       }
     },
     "BTC/USDT:USDT": {
@@ -345,20 +345,20 @@
       "pf": 0.301
     },
     {
+      "pair": "SOL/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=29% PF=0.50 n=7 profit=-0.74",
+      "n": 7,
+      "wr": 0.2857,
+      "pf": 0.497
+    },
+    {
       "pair": "FET/USDT:USDT",
       "regime": "BEAR",
       "reason": "WR=33% PF=0.23 n=6 profit=-2.84",
       "n": 6,
       "wr": 0.3333,
       "pf": 0.23
-    },
-    {
-      "pair": "SOL/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=38% PF=0.66 n=8 profit=-0.50",
-      "n": 8,
-      "wr": 0.375,
-      "pf": 0.66
     },
     {
       "pair": "BTC/USDT:USDT",
