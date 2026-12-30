@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:00:01.481223+00:00",
+  "updated": "2026-12-30T16:30:01.883974+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,26 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "ARB/USDT:USDT": {
-      "BEAR": {
-        "n": 6,
-        "wins": 2,
-        "losses": 4,
-        "wr": 0.3333,
-        "pf": 0.361,
-        "profit_usdt": -2.21,
-        "avg_profit_pct": -0.688
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 0,
-        "losses": 1,
-        "wr": 0.0,
-        "pf": 0.0,
-        "profit_usdt": -0.45,
-        "avg_profit_pct": -0.86
-      }
-    },
     "TAO/USDT:USDT": {
       "BEAR": {
         "n": 9,
@@ -263,6 +243,26 @@
         "avg_profit_pct": 0.143
       }
     },
+    "ARB/USDT:USDT": {
+      "CRASH": {
+        "n": 1,
+        "wins": 0,
+        "losses": 1,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -0.45,
+        "avg_profit_pct": -0.86
+      },
+      "BEAR": {
+        "n": 5,
+        "wins": 1,
+        "losses": 4,
+        "wr": 0.2,
+        "pf": 0.301,
+        "profit_usdt": -2.42,
+        "avg_profit_pct": -0.906
+      }
+    },
     "ETH/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -337,20 +337,20 @@
       "pf": 0.174
     },
     {
+      "pair": "ARB/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=20% PF=0.30 n=5 profit=-2.42",
+      "n": 5,
+      "wr": 0.2,
+      "pf": 0.301
+    },
+    {
       "pair": "FET/USDT:USDT",
       "regime": "BEAR",
       "reason": "WR=33% PF=0.23 n=6 profit=-2.84",
       "n": 6,
       "wr": 0.3333,
       "pf": 0.23
-    },
-    {
-      "pair": "ARB/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=33% PF=0.36 n=6 profit=-2.21",
-      "n": 6,
-      "wr": 0.3333,
-      "pf": 0.361
     },
     {
       "pair": "SOL/USDT:USDT",
