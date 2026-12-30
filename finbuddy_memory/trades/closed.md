@@ -1286,3 +1286,4 @@
 | 2026-12-30 07:20:56 | RENDER/USDT:USDT | SHORT | 6h10m | -1.47% | -0.78 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-30 10:00:46 | APT/USDT:USDT | SHORT | 6h00m | -3.27% | -1.74 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-30 10:07:31 | POL/USDT:USDT | SHORT | 5h07m | -3.26% | -1.73 | stop_loss | BEAR | freqai_regression_v23_sh |
+| 2026-12-30 11:21:02 | ETH/USDT:USDT | SHORT | 6h00m | -1.04% | -0.54 | time_limit_exit | BEAR | freqai_regression_v23_sh |
