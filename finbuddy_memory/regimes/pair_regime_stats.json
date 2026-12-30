@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:00:01.555242+00:00",
+  "updated": "2026-12-30T10:30:02.070621+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,26 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "ADA/USDT:USDT": {
-      "BEAR": {
-        "n": 5,
-        "wins": 3,
-        "losses": 2,
-        "wr": 0.6,
-        "pf": 1.217,
-        "profit_usdt": 0.26,
-        "avg_profit_pct": 0.108
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 1.0,
-        "avg_profit_pct": 1.88
-      }
-    },
     "AVAX/USDT:USDT": {
       "BEAR": {
         "n": 2,
@@ -139,13 +119,13 @@
     },
     "APT/USDT:USDT": {
       "BEAR": {
-        "n": 5,
+        "n": 6,
         "wins": 3,
-        "losses": 2,
-        "wr": 0.6,
-        "pf": 3.867,
-        "profit_usdt": 1.29,
-        "avg_profit_pct": 0.49
+        "losses": 3,
+        "wr": 0.5,
+        "pf": 0.795,
+        "profit_usdt": -0.45,
+        "avg_profit_pct": -0.137
       },
       "CRASH": {
         "n": 1,
@@ -170,13 +150,13 @@
     },
     "POL/USDT:USDT": {
       "BEAR": {
-        "n": 6,
+        "n": 7,
         "wins": 3,
-        "losses": 3,
-        "wr": 0.5,
-        "pf": 0.711,
-        "profit_usdt": -0.39,
-        "avg_profit_pct": -0.123
+        "losses": 4,
+        "wr": 0.4286,
+        "pf": 0.312,
+        "profit_usdt": -2.12,
+        "avg_profit_pct": -0.571
       }
     },
     "BTC/USDT:USDT": {
@@ -261,6 +241,26 @@
         "pf": 1.24,
         "profit_usdt": 0.49,
         "avg_profit_pct": 0.12
+      }
+    },
+    "ADA/USDT:USDT": {
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 1.0,
+        "avg_profit_pct": 1.88
+      },
+      "BEAR": {
+        "n": 4,
+        "wins": 3,
+        "losses": 1,
+        "wr": 0.75,
+        "pf": 1.237,
+        "profit_usdt": 0.28,
+        "avg_profit_pct": 0.143
       }
     },
     "ETH/USDT:USDT": {
