@@ -1292,3 +1292,5 @@
 | 2026-12-30 23:56:34 | LINK/USDT:USDT | SHORT | 3h55m | -3.79% | -2.00 | stop_loss | BEAR | freqai_regression_v23_sh |
 | 2026-12-31 02:11:47 | WIF/USDT:USDT | SHORT | 6h01m | -4.93% | -2.61 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-31 05:57:07 | XRP/USDT:USDT | SHORT | 6h00m | -1.21% | -0.64 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2026-12-31 16:00:52 | XRP/USDT:USDT | SHORT | 4h00m | +1.97% | +1.03 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-31 16:00:52 | APT/USDT:USDT | SHORT | 1h00m | +2.98% | +1.56 | exit_signal | BEAR | freqai_regression_v23_sh |
