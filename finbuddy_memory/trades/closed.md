@@ -1294,3 +1294,4 @@
 | 2026-12-31 05:57:07 | XRP/USDT:USDT | SHORT | 6h00m | -1.21% | -0.64 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2026-12-31 16:00:52 | XRP/USDT:USDT | SHORT | 4h00m | +1.97% | +1.03 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2026-12-31 16:00:52 | APT/USDT:USDT | SHORT | 1h00m | +2.98% | +1.56 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2026-12-31 17:00:29 | ADA/USDT:USDT | SHORT | 0h39m | +0.28% | +0.15 | exit_signal | BEAR | freqai_regression_v23_sh |
