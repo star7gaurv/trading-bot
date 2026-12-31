@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:00:02.238921+00:00",
+  "updated": "2026-12-31T16:30:01.793492+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -22,13 +22,13 @@
     },
     "APT/USDT:USDT": {
       "BEAR": {
-        "n": 6,
-        "wins": 3,
+        "n": 7,
+        "wins": 4,
         "losses": 3,
-        "wr": 0.5,
-        "pf": 0.795,
-        "profit_usdt": -0.45,
-        "avg_profit_pct": -0.137
+        "wr": 0.5714,
+        "pf": 1.507,
+        "profit_usdt": 1.11,
+        "avg_profit_pct": 0.309
       },
       "CRASH": {
         "n": 1,
@@ -309,13 +309,13 @@
     },
     "XRP/USDT:USDT": {
       "BEAR": {
-        "n": 6,
-        "wins": 4,
+        "n": 7,
+        "wins": 5,
         "losses": 2,
-        "wr": 0.6667,
-        "pf": 1.89,
-        "profit_usdt": 0.73,
-        "avg_profit_pct": 0.232
+        "wr": 0.7143,
+        "pf": 3.146,
+        "profit_usdt": 1.76,
+        "avg_profit_pct": 0.48
       }
     }
   },
