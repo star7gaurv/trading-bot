@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:00:01.718842+00:00",
+  "updated": "2026-12-31T04:30:01.571481+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "ONDO/USDT:USDT": {
-      "BEAR": {
-        "n": 12,
-        "wins": 7,
-        "losses": 5,
-        "wr": 0.5833,
-        "pf": 2.384,
-        "profit_usdt": 4.54,
-        "avg_profit_pct": 0.712
-      }
-    },
     "FET/USDT:USDT": {
       "BEAR": {
         "n": 6,
@@ -60,6 +49,17 @@
         "pf": null,
         "profit_usdt": 0.64,
         "avg_profit_pct": 1.21
+      }
+    },
+    "ONDO/USDT:USDT": {
+      "BEAR": {
+        "n": 11,
+        "wins": 7,
+        "losses": 4,
+        "wr": 0.6364,
+        "pf": 4.273,
+        "profit_usdt": 5.99,
+        "avg_profit_pct": 1.022
       }
     },
     "NEAR/USDT:USDT": {
