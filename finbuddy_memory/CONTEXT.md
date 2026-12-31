@@ -1,20 +1,20 @@
 # Cortexa — Master Context
-Last updated: 2026-12-31 15:15 UTC
+Last updated: 2026-12-31 15:30 UTC
 
 ## Current Regime
 Regime: **BEAR** | Confidence: 80.0% | Since: 2026-12-31
 
 ## Market Sentiment
 Fear & Greed: 19 (Extreme Fear)
-BTC Dominance: 54.82%
+BTC Dominance: 54.79%
 News Sentiment: 100.0% bullish
 
 ## Bot Performance
 Total Trades: 1714 | Win Rate: 46.4% | Total P&L: -5.7%
 
 ## Open Trades (2)
-- XRP/USDT:USDT: Entry 0.76 | Current 0.75 | P&L: 1.19%
-- APT/USDT:USDT: Entry 0.33 | Current 0.33 | P&L: 1.05%
+- XRP/USDT:USDT: Entry 0.76 | Current 0.75 | P&L: 0.96%
+- APT/USDT:USDT: Entry 0.33 | Current 0.33 | P&L: 1.17%
 ## Risk Flags
 - None
 
