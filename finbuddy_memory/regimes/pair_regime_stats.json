@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:30:01.571481+00:00",
+  "updated": "2026-12-31T05:00:01.380241+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "FET/USDT:USDT": {
-      "BEAR": {
-        "n": 6,
-        "wins": 2,
-        "losses": 4,
-        "wr": 0.3333,
-        "pf": 0.23,
-        "profit_usdt": -2.84,
-        "avg_profit_pct": -0.89
-      }
-    },
     "LTC/USDT:USDT": {
       "BEAR": {
         "n": 16,
@@ -285,6 +274,17 @@
         "avg_profit_pct": -0.608
       }
     },
+    "FET/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 2,
+        "losses": 3,
+        "wr": 0.4,
+        "pf": 0.29,
+        "profit_usdt": -2.08,
+        "avg_profit_pct": -0.784
+      }
+    },
     "FIL/USDT:USDT": {
       "BEAR": {
         "n": 5,
@@ -351,14 +351,6 @@
       "n": 7,
       "wr": 0.2857,
       "pf": 0.497
-    },
-    {
-      "pair": "FET/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=33% PF=0.23 n=6 profit=-2.84",
-      "n": 6,
-      "wr": 0.3333,
-      "pf": 0.23
     },
     {
       "pair": "BTC/USDT:USDT",
