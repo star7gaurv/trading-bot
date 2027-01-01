@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:00:01.961920+00:00",
+  "updated": "2027-01-01T09:30:01.654872+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,37 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "APT/USDT:USDT": {
-      "BEAR": {
-        "n": 7,
-        "wins": 4,
-        "losses": 3,
-        "wr": 0.5714,
-        "pf": 1.507,
-        "profit_usdt": 1.11,
-        "avg_profit_pct": 0.309
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.64,
-        "avg_profit_pct": 1.21
-      }
-    },
-    "ONDO/USDT:USDT": {
-      "BEAR": {
-        "n": 11,
-        "wins": 7,
-        "losses": 4,
-        "wr": 0.6364,
-        "pf": 4.273,
-        "profit_usdt": 5.99,
-        "avg_profit_pct": 1.022
-      }
-    },
     "NEAR/USDT:USDT": {
       "BEAR": {
         "n": 5,
@@ -64,13 +33,13 @@
     },
     "POL/USDT:USDT": {
       "BEAR": {
-        "n": 8,
-        "wins": 4,
+        "n": 9,
+        "wins": 5,
         "losses": 4,
-        "wr": 0.5,
-        "pf": 0.636,
-        "profit_usdt": -1.12,
-        "avg_profit_pct": -0.262
+        "wr": 0.5556,
+        "pf": 0.701,
+        "profit_usdt": -0.92,
+        "avg_profit_pct": -0.192
       }
     },
     "SOL/USDT:USDT": {
@@ -82,6 +51,37 @@
         "pf": 0.497,
         "profit_usdt": -0.74,
         "avg_profit_pct": -0.204
+      }
+    },
+    "APT/USDT:USDT": {
+      "BEAR": {
+        "n": 6,
+        "wins": 4,
+        "losses": 2,
+        "wr": 0.6667,
+        "pf": 1.675,
+        "profit_usdt": 1.33,
+        "avg_profit_pct": 0.428
+      },
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.64,
+        "avg_profit_pct": 1.21
+      }
+    },
+    "ONDO/USDT:USDT": {
+      "BEAR": {
+        "n": 10,
+        "wins": 7,
+        "losses": 3,
+        "wr": 0.7,
+        "pf": 5.393,
+        "profit_usdt": 6.37,
+        "avg_profit_pct": 1.195
       }
     },
     "BTC/USDT:USDT": {
@@ -276,13 +276,13 @@
     },
     "FET/USDT:USDT": {
       "BEAR": {
-        "n": 5,
+        "n": 6,
         "wins": 2,
-        "losses": 3,
-        "wr": 0.4,
-        "pf": 0.29,
-        "profit_usdt": -2.08,
-        "avg_profit_pct": -0.784
+        "losses": 4,
+        "wr": 0.3333,
+        "pf": 0.281,
+        "profit_usdt": -2.18,
+        "avg_profit_pct": -0.687
       }
     },
     "FIL/USDT:USDT": {
@@ -359,6 +359,14 @@
       "n": 7,
       "wr": 0.2857,
       "pf": 0.497
+    },
+    {
+      "pair": "FET/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=33% PF=0.28 n=6 profit=-2.18",
+      "n": 6,
+      "wr": 0.3333,
+      "pf": 0.281
     },
     {
       "pair": "ETH/USDT:USDT",
