@@ -1300,3 +1300,4 @@
 | 2027-01-01 02:11:14 | ETH/USDT:USDT | SHORT | 6h00m | -0.21% | -0.11 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 04:14:24 | ADA/USDT:USDT | SHORT | 6h14m | -0.03% | -0.02 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 06:00:39 | UNI/USDT:USDT | SHORT | 6h00m | -0.14% | -0.07 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 08:11:25 | NEAR/USDT:USDT | SHORT | 6h00m | -4.19% | -2.18 | time_limit_exit | BEAR | freqai_regression_v23_sh |
