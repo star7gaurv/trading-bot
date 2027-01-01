@@ -12,8 +12,8 @@
       "er": 0.118,
       "vol_pct": 1.39,
       "deployed_at": "2026-12-19T21:40:04.180464+00:00",
-      "last_price": 0.121925,
-      "last_price_ts": "2027-01-01T00:40:02.461975+00:00",
+      "last_price": 0.12148500000000001,
+      "last_price_ts": "2027-01-01T01:40:03.095316+00:00",
       "execution_model": "book_v1",
       "quote_cash": 29.985,
       "base_qty": 2080.372063711035,
@@ -87,7 +87,7 @@
       },
       "fees_paid": 0.0989832,
       "slippage_cost": 0.0464832,
-      "last_equity": 283.63436387,
+      "last_equity": 282.71900016,
       "closing": false
     },
     "ONDO": {
@@ -102,8 +102,8 @@
       "er": 0.147,
       "vol_pct": 1.14,
       "deployed_at": "2026-12-28T07:40:03.942863+00:00",
-      "last_price": 0.13595000000000002,
-      "last_price_ts": "2027-01-01T00:40:02.806442+00:00",
+      "last_price": 0.13695000000000002,
+      "last_price_ts": "2027-01-01T01:40:03.442474+00:00",
       "execution_model": "book_v1",
       "quote_cash": 92.4018921742,
       "base_qty": 1462.6104022425,
@@ -177,7 +177,7 @@
       },
       "fees_paid": 0.09947508,
       "slippage_cost": 0.04697508,
-      "last_equity": 291.24377636,
+      "last_equity": 292.70638676,
       "closing": false
     },
     "ARB": {
@@ -192,8 +192,8 @@
       "er": 0.009,
       "vol_pct": 0.93,
       "deployed_at": "2026-12-29T16:40:04.682324+00:00",
-      "last_price": 0.09489500000000001,
-      "last_price_ts": "2027-01-01T00:40:03.144981+00:00",
+      "last_price": 0.09432499999999999,
+      "last_price_ts": "2027-01-01T01:40:03.798112+00:00",
       "execution_model": "book_v1",
       "quote_cash": 183.265724248,
       "base_qty": 1229.853346595364,
@@ -278,12 +278,12 @@
       },
       "fees_paid": 0.09366348,
       "slippage_cost": 0.04116348,
-      "last_equity": 299.97265757,
+      "last_equity": 299.27164117,
       "closing": false
     }
   },
   "realized_pnl": -293.863651,
-  "last_update": "2027-01-01T00:40:03.160670+00:00",
+  "last_update": "2027-01-01T01:40:03.813449+00:00",
   "execution": {
     "submitted": 616,
     "filled": 440,
