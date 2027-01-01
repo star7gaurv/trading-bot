@@ -1306,3 +1306,4 @@
 | 2027-01-01 10:01:10 | WIF/USDT:USDT | SHORT | 6h00m | -0.90% | -0.47 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 10:57:40 | ADA/USDT:USDT | SHORT | 5h57m | -3.91% | -2.06 | stop_loss | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 13:01:53 | APT/USDT:USDT | SHORT | 6h01m | -2.34% | -1.23 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 14:01:49 | UNI/USDT:USDT | SHORT | 6h01m | -2.23% | -1.07 | time_limit_exit | BEAR | freqai_regression_v23_sh |
