@@ -1308,3 +1308,6 @@
 | 2027-01-01 13:01:53 | APT/USDT:USDT | SHORT | 6h01m | -2.34% | -1.23 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 14:01:49 | UNI/USDT:USDT | SHORT | 6h01m | -2.23% | -1.07 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 16:02:17 | POL/USDT:USDT | SHORT | 6h01m | -0.21% | -0.11 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 22:00:48 | POL/USDT:USDT | SHORT | 5h00m | +2.69% | +1.40 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 22:00:58 | APT/USDT:USDT | SHORT | 3h00m | +3.89% | +2.03 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 22:01:13 | LINK/USDT:USDT | SHORT | 1h00m | +1.82% | +0.95 | exit_signal | BEAR | freqai_regression_v23_sh |
