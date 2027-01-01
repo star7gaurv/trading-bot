@@ -3,10 +3,39 @@
   "realized_pnl": 0.181394,
   "wins": 43,
   "losses": 50,
-  "last_update": "2027-01-01T21:50:14.579544+00:00",
-  "pending_orders": {},
+  "last_update": "2027-01-01T22:50:16.542032+00:00",
+  "pending_orders": {
+    "FILUSDT": {
+      "order_id": "adcbdb5bc7af421693c04ae2fa65c42f",
+      "status": "submitted",
+      "side": "buy",
+      "requested_notional": 200.0,
+      "limit_price": 0.4301,
+      "submitted_at": "2027-01-01T22:50:15.207125+00:00",
+      "expires_at": "2027-01-02T00:20:15.207125+00:00",
+      "book_bid": 0.4301,
+      "book_ask": 0.4302,
+      "symbol": "FILUSDT",
+      "liq_long_z": 2.058,
+      "liq_long_usd": 547169.0
+    },
+    "SUIUSDT": {
+      "order_id": "a43c4499f6b74a3692b069563c74bf51",
+      "status": "submitted",
+      "side": "buy",
+      "requested_notional": 200.0,
+      "limit_price": 0.5411,
+      "submitted_at": "2027-01-01T22:50:15.954733+00:00",
+      "expires_at": "2027-01-02T00:20:15.954733+00:00",
+      "book_bid": 0.5411,
+      "book_ask": 0.5412,
+      "symbol": "SUIUSDT",
+      "liq_long_z": 2.005,
+      "liq_long_usd": 457037.0
+    }
+  },
   "execution": {
-    "submitted": 64,
+    "submitted": 66,
     "filled": 90,
     "partial": 0,
     "expired": 19,
