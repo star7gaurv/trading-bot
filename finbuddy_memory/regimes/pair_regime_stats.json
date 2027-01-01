@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:00:01.974595+00:00",
+  "updated": "2027-01-01T04:30:01.972230+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -212,13 +212,13 @@
         "avg_profit_pct": 1.88
       },
       "BEAR": {
-        "n": 5,
+        "n": 6,
         "wins": 4,
-        "losses": 1,
-        "wr": 0.8,
-        "pf": 1.364,
-        "profit_usdt": 0.43,
-        "avg_profit_pct": 0.17
+        "losses": 2,
+        "wr": 0.6667,
+        "pf": 1.342,
+        "profit_usdt": 0.41,
+        "avg_profit_pct": 0.137
       }
     },
     "ARB/USDT:USDT": {
