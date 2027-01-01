@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:00:01.849357+00:00",
+  "updated": "2027-01-01T02:30:02.115302+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -75,13 +75,13 @@
     },
     "POL/USDT:USDT": {
       "BEAR": {
-        "n": 7,
-        "wins": 3,
+        "n": 8,
+        "wins": 4,
         "losses": 4,
-        "wr": 0.4286,
-        "pf": 0.312,
-        "profit_usdt": -2.12,
-        "avg_profit_pct": -0.571
+        "wr": 0.5,
+        "pf": 0.636,
+        "profit_usdt": -1.12,
+        "avg_profit_pct": -0.262
       }
     },
     "SOL/USDT:USDT": {
@@ -139,13 +139,13 @@
     },
     "OP/USDT:USDT": {
       "BEAR": {
-        "n": 1,
+        "n": 2,
         "wins": 0,
-        "losses": 1,
+        "losses": 2,
         "wr": 0.0,
         "pf": 0.0,
-        "profit_usdt": -0.82,
-        "avg_profit_pct": -1.55
+        "profit_usdt": -0.87,
+        "avg_profit_pct": -0.825
       }
     },
     "LDO/USDT:USDT": {
@@ -243,13 +243,13 @@
     },
     "ETH/USDT:USDT": {
       "BEAR": {
-        "n": 7,
+        "n": 8,
         "wins": 3,
-        "losses": 4,
-        "wr": 0.4286,
-        "pf": 0.628,
-        "profit_usdt": -1.38,
-        "avg_profit_pct": -0.39
+        "losses": 5,
+        "wr": 0.375,
+        "pf": 0.61,
+        "profit_usdt": -1.49,
+        "avg_profit_pct": -0.368
       }
     },
     "ENA/USDT:USDT": {
@@ -351,6 +351,14 @@
       "n": 7,
       "wr": 0.2857,
       "pf": 0.497
+    },
+    {
+      "pair": "ETH/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=38% PF=0.61 n=8 profit=-1.49",
+      "n": 8,
+      "wr": 0.375,
+      "pf": 0.61
     },
     {
       "pair": "BTC/USDT:USDT",
