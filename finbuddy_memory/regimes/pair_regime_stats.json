@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:00:02.209876+00:00",
+  "updated": "2027-01-01T17:30:01.837216+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,28 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "BTC/USDT:USDT": {
-      "BEAR": {
-        "n": 8,
-        "wins": 3,
-        "losses": 5,
-        "wr": 0.375,
-        "pf": 0.671,
-        "profit_usdt": -0.8,
-        "avg_profit_pct": -0.254
-      }
-    },
-    "UNI/USDT:USDT": {
-      "BEAR": {
-        "n": 6,
-        "wins": 2,
-        "losses": 4,
-        "wr": 0.3333,
-        "pf": 1.411,
-        "profit_usdt": 0.99,
-        "avg_profit_pct": 0.302
-      }
-    },
     "LTC/USDT:USDT": {
       "BEAR": {
         "n": 15,
@@ -62,6 +40,17 @@
         "pf": 0.0,
         "profit_usdt": -6.7,
         "avg_profit_pct": -3.295
+      }
+    },
+    "BTC/USDT:USDT": {
+      "BEAR": {
+        "n": 7,
+        "wins": 3,
+        "losses": 4,
+        "wr": 0.4286,
+        "pf": 0.703,
+        "profit_usdt": -0.69,
+        "avg_profit_pct": -0.263
       }
     },
     "DOT/USDT:USDT": {
@@ -157,6 +146,17 @@
         "pf": 0.494,
         "profit_usdt": -2.59,
         "avg_profit_pct": -0.487
+      }
+    },
+    "UNI/USDT:USDT": {
+      "BEAR": {
+        "n": 5,
+        "wins": 2,
+        "losses": 3,
+        "wr": 0.4,
+        "pf": 1.692,
+        "profit_usdt": 1.39,
+        "avg_profit_pct": 0.526
       }
     },
     "APT/USDT:USDT": {
@@ -367,14 +367,6 @@
       "n": 8,
       "wr": 0.375,
       "pf": 0.61
-    },
-    {
-      "pair": "BTC/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=38% PF=0.67 n=8 profit=-0.80",
-      "n": 8,
-      "wr": 0.375,
-      "pf": 0.671
     }
   ]
 }
