@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:00:01.354451+00:00",
+  "updated": "2027-01-01T16:30:01.411444+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,48 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "SOL/USDT:USDT": {
-      "BEAR": {
-        "n": 7,
-        "wins": 2,
-        "losses": 5,
-        "wr": 0.2857,
-        "pf": 0.497,
-        "profit_usdt": -0.74,
-        "avg_profit_pct": -0.204
-      }
-    },
-    "APT/USDT:USDT": {
-      "BEAR": {
-        "n": 7,
-        "wins": 4,
-        "losses": 3,
-        "wr": 0.5714,
-        "pf": 1.031,
-        "profit_usdt": 0.1,
-        "avg_profit_pct": 0.033
-      },
-      "CRASH": {
-        "n": 1,
-        "wins": 1,
-        "losses": 0,
-        "wr": 1.0,
-        "pf": null,
-        "profit_usdt": 0.64,
-        "avg_profit_pct": 1.21
-      }
-    },
-    "ONDO/USDT:USDT": {
-      "BEAR": {
-        "n": 10,
-        "wins": 7,
-        "losses": 3,
-        "wr": 0.7,
-        "pf": 5.393,
-        "profit_usdt": 6.37,
-        "avg_profit_pct": 1.195
-      }
-    },
     "BTC/USDT:USDT": {
       "BEAR": {
         "n": 8,
@@ -126,6 +84,17 @@
         "avg_profit_pct": 5.26
       }
     },
+    "ONDO/USDT:USDT": {
+      "BEAR": {
+        "n": 9,
+        "wins": 7,
+        "losses": 2,
+        "wr": 0.7778,
+        "pf": 6.517,
+        "profit_usdt": 6.62,
+        "avg_profit_pct": 1.38
+      }
+    },
     "OP/USDT:USDT": {
       "BEAR": {
         "n": 2,
@@ -188,6 +157,26 @@
         "pf": 0.494,
         "profit_usdt": -2.59,
         "avg_profit_pct": -0.487
+      }
+    },
+    "APT/USDT:USDT": {
+      "CRASH": {
+        "n": 1,
+        "wins": 1,
+        "losses": 0,
+        "wr": 1.0,
+        "pf": null,
+        "profit_usdt": 0.64,
+        "avg_profit_pct": 1.21
+      },
+      "BEAR": {
+        "n": 6,
+        "wins": 4,
+        "losses": 2,
+        "wr": 0.6667,
+        "pf": 1.111,
+        "profit_usdt": 0.33,
+        "avg_profit_pct": 0.11
       }
     },
     "ADA/USDT:USDT": {
@@ -287,13 +276,24 @@
     },
     "POL/USDT:USDT": {
       "BEAR": {
-        "n": 8,
+        "n": 9,
         "wins": 5,
-        "losses": 3,
-        "wr": 0.625,
-        "pf": 0.777,
-        "profit_usdt": -0.62,
-        "avg_profit_pct": -0.145
+        "losses": 4,
+        "wr": 0.5556,
+        "pf": 0.747,
+        "profit_usdt": -0.73,
+        "avg_profit_pct": -0.152
+      }
+    },
+    "SOL/USDT:USDT": {
+      "BEAR": {
+        "n": 6,
+        "wins": 1,
+        "losses": 5,
+        "wr": 0.1667,
+        "pf": 0.401,
+        "profit_usdt": -0.88,
+        "avg_profit_pct": -0.282
       }
     },
     "RENDER/USDT:USDT": {
@@ -321,6 +321,14 @@
   },
   "blocked": [
     {
+      "pair": "SOL/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=17% PF=0.40 n=6 profit=-0.88",
+      "n": 6,
+      "wr": 0.1667,
+      "pf": 0.401
+    },
+    {
       "pair": "FIL/USDT:USDT",
       "regime": "BEAR",
       "reason": "WR=20% PF=0.08 n=5 profit=-1.22",
@@ -343,14 +351,6 @@
       "n": 5,
       "wr": 0.2,
       "pf": 0.301
-    },
-    {
-      "pair": "SOL/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=29% PF=0.50 n=7 profit=-0.74",
-      "n": 7,
-      "wr": 0.2857,
-      "pf": 0.497
     },
     {
       "pair": "FET/USDT:USDT",
