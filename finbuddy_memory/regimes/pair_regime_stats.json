@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:00:01.942265+00:00",
+  "updated": "2027-01-01T11:30:01.591741+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,28 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "NEAR/USDT:USDT": {
-      "BEAR": {
-        "n": 5,
-        "wins": 1,
-        "losses": 4,
-        "wr": 0.2,
-        "pf": 0.164,
-        "profit_usdt": -5.6,
-        "avg_profit_pct": -2.196
-      }
-    },
-    "TAO/USDT:USDT": {
-      "BEAR": {
-        "n": 7,
-        "wins": 4,
-        "losses": 3,
-        "wr": 0.5714,
-        "pf": 3.917,
-        "profit_usdt": 3.15,
-        "avg_profit_pct": 0.853
-      }
-    },
     "POL/USDT:USDT": {
       "BEAR": {
         "n": 9,
@@ -115,6 +93,28 @@
         "pf": 0.694,
         "profit_usdt": -1.77,
         "avg_profit_pct": -0.214
+      }
+    },
+    "TAO/USDT:USDT": {
+      "BEAR": {
+        "n": 6,
+        "wins": 3,
+        "losses": 3,
+        "wr": 0.5,
+        "pf": 3.648,
+        "profit_usdt": 2.86,
+        "avg_profit_pct": 0.903
+      }
+    },
+    "NEAR/USDT:USDT": {
+      "BEAR": {
+        "n": 4,
+        "wins": 0,
+        "losses": 4,
+        "wr": 0.0,
+        "pf": 0.0,
+        "profit_usdt": -6.7,
+        "avg_profit_pct": -3.295
       }
     },
     "DOT/USDT:USDT": {
@@ -212,13 +212,13 @@
         "avg_profit_pct": 1.88
       },
       "BEAR": {
-        "n": 6,
+        "n": 7,
         "wins": 4,
-        "losses": 2,
-        "wr": 0.6667,
-        "pf": 1.342,
-        "profit_usdt": 0.41,
-        "avg_profit_pct": 0.137
+        "losses": 3,
+        "wr": 0.5714,
+        "pf": 0.494,
+        "profit_usdt": -1.65,
+        "avg_profit_pct": -0.441
       }
     },
     "ARB/USDT:USDT": {
@@ -327,14 +327,6 @@
       "n": 5,
       "wr": 0.2,
       "pf": 0.083
-    },
-    {
-      "pair": "NEAR/USDT:USDT",
-      "regime": "BEAR",
-      "reason": "WR=20% PF=0.16 n=5 profit=-5.60",
-      "n": 5,
-      "wr": 0.2,
-      "pf": 0.164
     },
     {
       "pair": "LDO/USDT:USDT",
