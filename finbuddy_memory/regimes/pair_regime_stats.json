@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:00:01.244587+00:00",
+  "updated": "2027-01-01T10:30:02.142272+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -192,13 +192,13 @@
     },
     "WIF/USDT:USDT": {
       "BEAR": {
-        "n": 9,
+        "n": 10,
         "wins": 4,
-        "losses": 5,
-        "wr": 0.4444,
-        "pf": 0.544,
-        "profit_usdt": -2.12,
-        "avg_profit_pct": -0.441
+        "losses": 6,
+        "wr": 0.4,
+        "pf": 0.494,
+        "profit_usdt": -2.59,
+        "avg_profit_pct": -0.487
       }
     },
     "ADA/USDT:USDT": {
