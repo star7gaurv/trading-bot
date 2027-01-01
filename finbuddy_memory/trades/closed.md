@@ -1303,3 +1303,4 @@
 | 2027-01-01 08:11:25 | NEAR/USDT:USDT | SHORT | 6h00m | -4.19% | -2.18 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 09:12:04 | POL/USDT:USDT | SHORT | 6h11m | +0.37% | +0.20 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 09:00:44 | FET/USDT:USDT | SHORT | 6h00m | -0.20% | -0.10 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 10:01:10 | WIF/USDT:USDT | SHORT | 6h00m | -0.90% | -0.47 | time_limit_exit | BEAR | freqai_regression_v23_sh |
