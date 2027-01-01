@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:00:01.622766+00:00",
+  "updated": "2027-01-01T07:30:01.684099+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "LTC/USDT:USDT": {
-      "BEAR": {
-        "n": 16,
-        "wins": 8,
-        "losses": 8,
-        "wr": 0.5,
-        "pf": 0.765,
-        "profit_usdt": -1.36,
-        "avg_profit_pct": -0.152
-      }
-    },
     "APT/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -115,6 +104,17 @@
         "pf": 2.537,
         "profit_usdt": 2.06,
         "avg_profit_pct": 0.808
+      }
+    },
+    "LTC/USDT:USDT": {
+      "BEAR": {
+        "n": 15,
+        "wins": 7,
+        "losses": 8,
+        "wr": 0.4667,
+        "pf": 0.694,
+        "profit_usdt": -1.77,
+        "avg_profit_pct": -0.214
       }
     },
     "DOT/USDT:USDT": {
