@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:00:01.402977+00:00",
+  "updated": "2027-01-01T08:30:02.203597+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -42,13 +42,13 @@
     },
     "NEAR/USDT:USDT": {
       "BEAR": {
-        "n": 4,
+        "n": 5,
         "wins": 1,
-        "losses": 3,
-        "wr": 0.25,
-        "pf": 0.243,
-        "profit_usdt": -3.42,
-        "avg_profit_pct": -1.698
+        "losses": 4,
+        "wr": 0.2,
+        "pf": 0.164,
+        "profit_usdt": -5.6,
+        "avg_profit_pct": -2.196
       }
     },
     "TAO/USDT:USDT": {
@@ -327,6 +327,14 @@
       "n": 5,
       "wr": 0.2,
       "pf": 0.083
+    },
+    {
+      "pair": "NEAR/USDT:USDT",
+      "regime": "BEAR",
+      "reason": "WR=20% PF=0.16 n=5 profit=-5.60",
+      "n": 5,
+      "wr": 0.2,
+      "pf": 0.164
     },
     {
       "pair": "LDO/USDT:USDT",
