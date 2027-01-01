@@ -1298,3 +1298,4 @@
 | 2027-01-01 02:00:38 | OP/USDT:USDT | SHORT | 6h00m | -0.10% | -0.05 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 02:00:58 | POL/USDT:USDT | SHORT | 6h00m | +1.90% | +1.00 | time_limit_exit | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 02:11:14 | ETH/USDT:USDT | SHORT | 6h00m | -0.21% | -0.11 | time_limit_exit | BEAR | freqai_regression_v23_sh |
+| 2027-01-01 04:14:24 | ADA/USDT:USDT | SHORT | 6h14m | -0.03% | -0.02 | time_limit_exit | BEAR | freqai_regression_v23_sh |
