@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:00:01.947732+00:00",
+  "updated": "2027-01-01T14:30:01.807130+00:00",
   "lookback_days": 30,
   "block_rule": {
     "min_trades": 5,
@@ -9,17 +9,6 @@
     "description": "Block pair-regime if n>=5 AND (WR<40% AND PF<0.7)"
   },
   "stats": {
-    "POL/USDT:USDT": {
-      "BEAR": {
-        "n": 9,
-        "wins": 5,
-        "losses": 4,
-        "wr": 0.5556,
-        "pf": 0.701,
-        "profit_usdt": -0.92,
-        "avg_profit_pct": -0.192
-      }
-    },
     "SOL/USDT:USDT": {
       "BEAR": {
         "n": 7,
@@ -75,13 +64,13 @@
     },
     "UNI/USDT:USDT": {
       "BEAR": {
-        "n": 5,
+        "n": 6,
         "wins": 2,
-        "losses": 3,
-        "wr": 0.4,
-        "pf": 2.537,
-        "profit_usdt": 2.06,
-        "avg_profit_pct": 0.808
+        "losses": 4,
+        "wr": 0.3333,
+        "pf": 1.411,
+        "profit_usdt": 0.99,
+        "avg_profit_pct": 0.302
       }
     },
     "LTC/USDT:USDT": {
@@ -294,6 +283,17 @@
         "pf": 0.083,
         "profit_usdt": -1.22,
         "avg_profit_pct": -0.46
+      }
+    },
+    "POL/USDT:USDT": {
+      "BEAR": {
+        "n": 8,
+        "wins": 5,
+        "losses": 3,
+        "wr": 0.625,
+        "pf": 0.777,
+        "profit_usdt": -0.62,
+        "avg_profit_pct": -0.145
       }
     },
     "RENDER/USDT:USDT": {
