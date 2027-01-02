@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T07:00:02.400266+00:00",
+  "generated": "2027-01-02T07:30:02.127208+00:00",
   "gate_active": true,
   "reasons": [
     "96 consecutive unique walk-forward FAILs (235 raw executions; since FinBuddyFreqAI_v23_2024-12-01_2026-06-01_20260605T183002)"
