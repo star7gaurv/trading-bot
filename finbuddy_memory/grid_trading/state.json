@@ -12,8 +12,8 @@
       "er": 0.147,
       "vol_pct": 1.14,
       "deployed_at": "2026-12-28T07:40:03.942863+00:00",
-      "last_price": 0.12375,
-      "last_price_ts": "2027-01-02T15:40:02.337913+00:00",
+      "last_price": 0.12484999999999999,
+      "last_price_ts": "2027-01-02T16:40:02.554732+00:00",
       "execution_model": "book_v1",
       "quote_cash": 62.4168921742,
       "base_qty": 1695.82968044889,
@@ -76,7 +76,7 @@
       },
       "fees_paid": 0.10547088,
       "slippage_cost": 0.05297088,
-      "last_equity": 272.27581513,
+      "last_equity": 274.14122778,
       "closing": false
     },
     "ENA": {
@@ -91,8 +91,8 @@
       "er": 0.01,
       "vol_pct": 1.08,
       "deployed_at": "2027-01-02T07:40:03.856180+00:00",
-      "last_price": 0.11136499999999999,
-      "last_price_ts": "2027-01-02T15:40:03.335644+00:00",
+      "last_price": 0.111635,
+      "last_price_ts": "2027-01-02T16:40:02.867933+00:00",
       "execution_model": "book_v1",
       "quote_cash": 119.94,
       "base_qty": 1583.432993319687,
@@ -199,7 +199,7 @@
       },
       "fees_paid": 0.0809958,
       "slippage_cost": 0.0284958,
-      "last_equity": 296.2790153,
+      "last_equity": 296.70654221,
       "closing": false
     },
     "NEAR": {
@@ -214,8 +214,8 @@
       "er": 0.024,
       "vol_pct": 0.96,
       "deployed_at": "2027-01-02T15:40:03.505021+00:00",
-      "last_price": 2.4655,
-      "last_price_ts": "2027-01-02T15:40:03.504790+00:00",
+      "last_price": 2.4915000000000003,
+      "last_price_ts": "2027-01-02T16:40:03.195241+00:00",
       "execution_model": "book_v1",
       "quote_cash": 149.925,
       "base_qty": 60.818127889089,
@@ -333,12 +333,12 @@
       },
       "fees_paid": 0.075,
       "slippage_cost": 0.0225,
-      "last_equity": 299.87209431,
+      "last_equity": 301.45336564,
       "closing": false
     }
   },
   "realized_pnl": -343.915521,
-  "last_update": "2027-01-02T15:40:04.192116+00:00",
+  "last_update": "2027-01-02T16:40:03.211073+00:00",
   "execution": {
     "submitted": 638,
     "filled": 451,
