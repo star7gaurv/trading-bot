@@ -12,8 +12,8 @@
       "er": 0.118,
       "vol_pct": 1.39,
       "deployed_at": "2026-12-19T21:40:04.180464+00:00",
-      "last_price": 0.120365,
-      "last_price_ts": "2027-01-02T01:40:03.229900+00:00",
+      "last_price": 0.118835,
+      "last_price_ts": "2027-01-02T02:40:03.029056+00:00",
       "execution_model": "book_v1",
       "quote_cash": 29.985,
       "base_qty": 2080.372063711035,
@@ -87,7 +87,7 @@
       },
       "fees_paid": 0.0989832,
       "slippage_cost": 0.0464832,
-      "last_equity": 280.38898345,
+      "last_equity": 277.20601419,
       "closing": false
     },
     "ONDO": {
@@ -102,8 +102,8 @@
       "er": 0.147,
       "vol_pct": 1.14,
       "deployed_at": "2026-12-28T07:40:03.942863+00:00",
-      "last_price": 0.13345,
-      "last_price_ts": "2027-01-02T01:40:03.577315+00:00",
+      "last_price": 0.13275,
+      "last_price_ts": "2027-01-02T02:40:03.466285+00:00",
       "execution_model": "book_v1",
       "quote_cash": 92.4018921742,
       "base_qty": 1462.6104022425,
@@ -177,7 +177,7 @@
       },
       "fees_paid": 0.09947508,
       "slippage_cost": 0.04697508,
-      "last_equity": 287.58725035,
+      "last_equity": 286.56342307,
       "closing": false
     },
     "ARB": {
@@ -192,8 +192,8 @@
       "er": 0.009,
       "vol_pct": 0.93,
       "deployed_at": "2026-12-29T16:40:04.682324+00:00",
-      "last_price": 0.089195,
-      "last_price_ts": "2027-01-02T01:40:03.921887+00:00",
+      "last_price": 0.088055,
+      "last_price_ts": "2027-01-02T02:40:03.807939+00:00",
       "execution_model": "book_v1",
       "quote_cash": 93.310724248,
       "base_qty": 2220.671191600183,
@@ -245,12 +245,12 @@
       },
       "fees_paid": 0.11165088,
       "slippage_cost": 0.05915088,
-      "last_equity": 291.38349118,
+      "last_equity": 288.85192602,
       "closing": false
     }
   },
   "realized_pnl": -293.863651,
-  "last_update": "2027-01-02T01:40:03.937701+00:00",
+  "last_update": "2027-01-02T02:40:03.822849+00:00",
   "execution": {
     "submitted": 616,
     "filled": 443,
