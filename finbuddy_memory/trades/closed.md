@@ -1312,3 +1312,4 @@
 | 2027-01-01 22:00:58 | APT/USDT:USDT | SHORT | 3h00m | +3.89% | +2.03 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 22:01:13 | LINK/USDT:USDT | SHORT | 1h00m | +1.82% | +0.95 | exit_signal | BEAR | freqai_regression_v23_sh |
 | 2027-01-01 23:00:22 | WIF/USDT:USDT | SHORT | 1h00m | +2.38% | +1.24 | exit_signal | BEAR | freqai_regression_v23_sh |
+| 2027-01-02 03:00:41 | NEAR/USDT:USDT | SHORT | 2h00m | +1.63% | +0.84 | exit_signal | BEAR | freqai_regression_v23_sh |
